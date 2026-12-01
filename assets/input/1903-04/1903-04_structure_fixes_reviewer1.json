@@ -1,0 +1,660 @@
+[
+  {
+    "id": "r1-s001",
+    "page": null,
+    "note": "italic -> underline",
+    "op": "clear_format",
+    "context": "Museum and insisted",
+    "target": "insisted",
+    "remove": [
+      "italic"
+    ]
+  },
+  {
+    "id": "r1-s002",
+    "page": null,
+    "note": "italic -> underline",
+    "op": "clear_format",
+    "context": "wild to buy",
+    "target": "wild",
+    "remove": [
+      "italic"
+    ]
+  },
+  {
+    "id": "r1-s003",
+    "page": null,
+    "note": "should not be underlined",
+    "op": "clear_format",
+    "context": "“Now Mr. Longyear",
+    "target": "Mr.",
+    "remove": [
+      "underline"
+    ]
+  },
+  {
+    "id": "r1-s004",
+    "page": null,
+    "note": "should not be underlined",
+    "op": "clear_format",
+    "context": "David Bispham",
+    "target": "Bispham",
+    "remove": [
+      "underline"
+    ]
+  },
+  {
+    "id": "r1-s005",
+    "page": null,
+    "note": "should not be italic",
+    "op": "clear_format",
+    "context": "Called on Mr. Garrison of",
+    "target": "The Nation",
+    "remove": [
+      "italic"
+    ]
+  },
+  {
+    "id": "r1-s006",
+    "page": null,
+    "note": "header/verse on its own line",
+    "op": "split_before",
+    "anchor": "Wednesday Dec. 2. 03. Somerset Hotel. Boston",
+    "at": "Shopped, Bernhard having"
+  },
+  {
+    "id": "r1-s007",
+    "page": null,
+    "note": "header/verse on its own line",
+    "op": "split_before",
+    "anchor": "Tuesday March 8. 04. Germantown",
+    "at": "Saw oculist"
+  },
+  {
+    "id": "r1-s008",
+    "page": null,
+    "note": "header/verse on its own line",
+    "op": "split_before",
+    "anchor": "Saturday March 12. 04. Plaza Hotel",
+    "at": "Used up of course"
+  },
+  {
+    "id": "r1-s009",
+    "page": null,
+    "note": "header/verse on its own line",
+    "op": "split_before",
+    "anchor": "Sunday March 13. 04. Plaza Hotel",
+    "at": "Jacacci came, boring"
+  },
+  {
+    "id": "r1-s010",
+    "page": null,
+    "note": "header/verse on its own line",
+    "op": "split_before",
+    "anchor": "Monday, April 4. 04. I Tatti",
+    "at": "Was fearfully seasick"
+  },
+  {
+    "id": "r1-s011",
+    "page": null,
+    "note": "header/verse on its own line",
+    "op": "split_before",
+    "anchor": "“The moon is hanging",
+    "at": "“Like a cutting"
+  },
+  {
+    "id": "r1-s012",
+    "page": null,
+    "note": "header/verse on its own line",
+    "op": "split_before",
+    "anchor": "Kugler entitled “The South”",
+    "at": "“The South”"
+  },
+  {
+    "id": "r1-s013",
+    "page": null,
+    "note": "header/verse on its own line",
+    "op": "split_before",
+    "anchor": "“Alas for the South",
+    "at": "“She was never"
+  },
+  {
+    "id": "r1-s014",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 6)",
+    "op": "join_next",
+    "anchor": "very beautiful and Turner - Whistler-esque as"
+  },
+  {
+    "id": "r1-s015",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 13)",
+    "op": "join_next",
+    "anchor": "dollar bill we must give it to our porter for"
+  },
+  {
+    "id": "r1-s016",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 31)",
+    "op": "join_next",
+    "anchor": "noon, and we had a great deal of general talk"
+  },
+  {
+    "id": "r1-s017",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 38)",
+    "op": "join_next",
+    "anchor": " athletic Gibson girl, very simple. We played"
+  },
+  {
+    "id": "r1-s018",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 42)",
+    "op": "join_next",
+    "anchor": "s about the “goings-on” of the idle rich here"
+  },
+  {
+    "id": "r1-s019",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 43)",
+    "op": "join_next",
+    "anchor": "for a barrel-organ concert."
+  },
+  {
+    "id": "r1-s020",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 53)",
+    "op": "join_next",
+    "anchor": "fened and dazed by the noise and swiftness of"
+  },
+  {
+    "id": "r1-s021",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 58)",
+    "op": "join_next",
+    "anchor": "rejoices in an Orchestrelle."
+  },
+  {
+    "id": "r1-s022",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 65)",
+    "op": "join_next",
+    "anchor": "ore, the philosopher. We met a beautiful Mrs."
+  },
+  {
+    "id": "r1-s023",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 71)",
+    "op": "join_next",
+    "anchor": "at remains in my mind as a horror. He went to"
+  },
+  {
+    "id": "r1-s024",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 79)",
+    "op": "join_next",
+    "anchor": "Virginia learning the accent. But the play of"
+  },
+  {
+    "id": "r1-s025",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 92)",
+    "op": "join_next",
+    "anchor": "m fiction in romancing about herself. But she"
+  },
+  {
+    "id": "r1-s026",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 139)",
+    "op": "join_next",
+    "anchor": "ew York at 9.30. Hutchins Hapgood met him and"
+  },
+  {
+    "id": "r1-s027",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 141)",
+    "op": "join_next",
+    "anchor": "ibutions authoritatively contradicted.” Prof."
+  },
+  {
+    "id": "r1-s028",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 142)",
+    "op": "join_next",
+    "anchor": "d horrified me, for no matter what out-of-the"
+  },
+  {
+    "id": "r1-s029",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 144)",
+    "op": "join_next",
+    "anchor": " Randall, the photographer, who took me under"
+  },
+  {
+    "id": "r1-s030",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 148)",
+    "op": "join_next",
+    "anchor": " that Lady Lou is in raptures over the review"
+  },
+  {
+    "id": "r1-s031",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 149)",
+    "op": "join_next",
+    "anchor": "a new divine incarnation."
+  },
+  {
+    "id": "r1-s032",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 153)",
+    "op": "join_next",
+    "anchor": "e went on to Mrs. Gardner’s at Green Hill. We"
+  },
+  {
+    "id": "r1-s033",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 155)",
+    "op": "join_next",
+    "anchor": "he is secretary to the Director of the Museum"
+  },
+  {
+    "id": "r1-s034",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 160)",
+    "op": "join_next",
+    "anchor": "rs. Barrett Wendell (out) and Mrs. Perry, who"
+  },
+  {
+    "id": "r1-s035",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 164)",
+    "op": "join_next",
+    "anchor": "vilege it was - what wonderful people you are"
+  },
+  {
+    "id": "r1-s036",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 170)",
+    "op": "join_next",
+    "anchor": " copy by the “Maître de Flémalle”. He brought"
+  },
+  {
+    "id": "r1-s037",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 181)",
+    "op": "join_next",
+    "anchor": " Miss Osgood, whom we found simply detestable"
+  },
+  {
+    "id": "r1-s038",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 201)",
+    "op": "join_next",
+    "anchor": ", and hurt him too. They are all purchases of"
+  },
+  {
+    "id": "r1-s039",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 206)",
+    "op": "join_next",
+    "anchor": "ith Mr. Loeb to Green Hill for lunch, and Mr."
+  },
+  {
+    "id": "r1-s040",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 208)",
+    "op": "join_next",
+    "anchor": "amily dinner at Dorchester, with a clever but"
+  },
+  {
+    "id": "r1-s041",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 223)",
+    "op": "join_next",
+    "anchor": " on Mrs. Willard and Mrs. West, and there met"
+  },
+  {
+    "id": "r1-s042",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 236)",
+    "op": "join_next",
+    "anchor": "bridge, I [081] left cards on people who were"
+  },
+  {
+    "id": "r1-s043",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 253)",
+    "op": "join_next",
+    "anchor": "Conte Campello called in the evening. Wrote a"
+  },
+  {
+    "id": "r1-s044",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 264)",
+    "op": "join_next",
+    "anchor": " rest of the time. She took us first to a Mr."
+  },
+  {
+    "id": "r1-s045",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 266)",
+    "op": "join_next",
+    "anchor": "tudio and feigned interest in her so horrible"
+  },
+  {
+    "id": "r1-s046",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 271)",
+    "op": "join_next",
+    "anchor": ". He is a delightful person to talk with. Mr."
+  },
+  {
+    "id": "r1-s047",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 275)",
+    "op": "join_next",
+    "anchor": "and then went to dine with the Robinsons, who"
+  },
+  {
+    "id": "r1-s048",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 280)",
+    "op": "join_next",
+    "anchor": "t Hale’s to a family lunch, the old patriarch"
+  },
+  {
+    "id": "r1-s049",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 314)",
+    "op": "join_next",
+    "anchor": "and her doctor have never known what seemed a"
+  },
+  {
+    "id": "r1-s050",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 316)",
+    "op": "join_next",
+    "anchor": "hat Tucker Burr told me. He telephoned to the"
+  },
+  {
+    "id": "r1-s051",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 322)",
+    "op": "join_next",
+    "anchor": "Decoration is really original."
+  },
+  {
+    "id": "r1-s052",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 331)",
+    "op": "join_next",
+    "anchor": "r called, and then Ned Warren, who remained 2"
+  },
+  {
+    "id": "r1-s053",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 335)",
+    "op": "join_next",
+    "anchor": "see me), the Dunnes (Mrs. Abbott too ill) and"
+  },
+  {
+    "id": "r1-s054",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 338)",
+    "op": "join_next",
+    "anchor": "better than anyone else’s."
+  },
+  {
+    "id": "r1-s055",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 339)",
+    "op": "join_next",
+    "anchor": "Kenyon Cox and Miss Eisham."
+  },
+  {
+    "id": "r1-s056",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 349)",
+    "op": "join_next",
+    "anchor": "laenzer’s, and then to lunch with La Farge at"
+  },
+  {
+    "id": "r1-s057",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 362)",
+    "op": "join_next",
+    "anchor": "nothing whatever to do with its sale."
+  },
+  {
+    "id": "r1-s058",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 369)",
+    "op": "join_next",
+    "anchor": "good, that he is delightful. His brother, Mr."
+  },
+  {
+    "id": "r1-s059",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 374)",
+    "op": "join_next",
+    "anchor": "h. I called on Miss Chanler, and then went to"
+  },
+  {
+    "id": "r1-s060",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 379)",
+    "op": "join_next",
+    "anchor": "guests. Remarkable cuisine."
+  },
+  {
+    "id": "r1-s061",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 380)",
+    "op": "join_next",
+    "anchor": "other guest, said that an evening there, when"
+  },
+  {
+    "id": "r1-s062",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 385)",
+    "op": "join_next",
+    "anchor": " Parsifal - a dreary bore - and Bernhard went"
+  },
+  {
+    "id": "r1-s063",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 397)",
+    "op": "join_next",
+    "anchor": "pictures in the morning. Then we saw Florence"
+  },
+  {
+    "id": "r1-s064",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 398)",
+    "op": "join_next",
+    "anchor": " a visit to the Metropolitan. There [134] Mr."
+  },
+  {
+    "id": "r1-s065",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 411)",
+    "op": "join_next",
+    "anchor": " had been going on for two weeks. All Chicago"
+  },
+  {
+    "id": "r1-s066",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 420)",
+    "op": "join_next",
+    "anchor": " Deering at the Club, and then went with Mrs."
+  },
+  {
+    "id": "r1-s067",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 421)",
+    "op": "join_next",
+    "anchor": "ewer (I forget the name of the paper) and Mr."
+  },
+  {
+    "id": "r1-s068",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 423)",
+    "op": "join_next",
+    "anchor": "hile B.B. and Lovett had a smoke and talk. It"
+  },
+  {
+    "id": "r1-s069",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 431)",
+    "op": "join_next",
+    "anchor": "h fresh strawberries. It must have cost about"
+  },
+  {
+    "id": "r1-s070",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 435)",
+    "op": "join_next",
+    "anchor": "we were having only the dregs!"
+  },
+  {
+    "id": "r1-s071",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 453)",
+    "op": "join_next",
+    "anchor": "ned with a Mr. and Mrs. Carlton Sprague, very"
+  },
+  {
+    "id": "r1-s072",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 460)",
+    "op": "join_next",
+    "anchor": "), and a dinner given by her at her club. Mr."
+  },
+  {
+    "id": "r1-s073",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 467)",
+    "op": "join_next",
+    "anchor": "I can never forget it!"
+  },
+  {
+    "id": "r1-s074",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 483)",
+    "op": "join_next",
+    "anchor": "to Elkins Park, to see Mr. Widener’s pictures"
+  },
+  {
+    "id": "r1-s075",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 495)",
+    "op": "join_next",
+    "anchor": "but eyes gave out."
+  },
+  {
+    "id": "r1-s076",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 506)",
+    "op": "join_next",
+    "anchor": "to be enormously successful."
+  },
+  {
+    "id": "r1-s077",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 508)",
+    "op": "join_next",
+    "anchor": "ocial feature”, and heard, as the people were"
+  },
+  {
+    "id": "r1-s078",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 516)",
+    "op": "join_next",
+    "anchor": "ardanapalian in its luxury, but it is hideous"
+  },
+  {
+    "id": "r1-s079",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 523)",
+    "op": "join_next",
+    "anchor": "pers of the courage and spirit with which the"
+  },
+  {
+    "id": "r1-s080",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 524)",
+    "op": "join_next",
+    "anchor": "terrific loss. Wandered disconsolately about,"
+  },
+  {
+    "id": "r1-s081",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 533)",
+    "op": "join_next",
+    "anchor": "see Mr. Samuel Ward’s things - Miss Norton of"
+  },
+  {
+    "id": "r1-s082",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 535)",
+    "op": "join_next",
+    "anchor": " Upton, and then met B.B. at Miss Hale’s. Mr."
+  },
+  {
+    "id": "r1-s083",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 538)",
+    "op": "join_next",
+    "anchor": "to see Mr. Waggaman’s collection this morning"
+  },
+  {
+    "id": "r1-s084",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 545)",
+    "op": "join_next",
+    "anchor": "called on us - Catholics."
+  },
+  {
+    "id": "r1-s085",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 550)",
+    "op": "join_next",
+    "anchor": "Gérome, Cabanel, Bouguereau!"
+  },
+  {
+    "id": "r1-s086",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 553)",
+    "op": "join_next",
+    "anchor": " went over the Congressional Library with Mr."
+  },
+  {
+    "id": "r1-s087",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 571)",
+    "op": "join_next",
+    "anchor": "ickerson. Then he carried B.B. off to see Dr."
+  },
+  {
+    "id": "r1-s088",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 578)",
+    "op": "join_next",
+    "anchor": "e us a charming reception at her Palace, with"
+  },
+  {
+    "id": "r1-s089",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 587)",
+    "op": "join_next",
+    "anchor": "B.B. buyer for the Museum."
+  },
+  {
+    "id": "r1-s090",
+    "page": null,
+    "note": "paragraph broken mid-sentence (orig. paragraph 598)",
+    "op": "join_next",
+    "anchor": " at the house of Mamie and tom Morton, such a"
+  }
+]

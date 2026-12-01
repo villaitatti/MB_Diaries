@@ -1,0 +1,124 @@
+# Transcription fix log — 1902-03.docx
+
+Generated: 2026-12-01T10:22:28.813228+00:00
+Fixes definition: `assets/input/1902-03/1902-03_fixes_reviewer1.json`
+
+## Applied (57)
+
+- **r1-001** — date header: double period
+  - `April 19. 1902..` → `April 19. 1902.`
+- **r1-002** — date header: double period
+  - `June 13. 1902..` → `June 13. 1902.`
+- **r1-003** — date header: double period
+  - `June 20. 1902..` → `June 20. 1902.`
+- **r1-004** — date header: double period
+  - `June 21. 1902..` → `June 21. 1902.`
+- **r1-005** — date header: double period
+  - `June 22. 1902..` → `June 22. 1902.`
+- **r1-006** — date header: double period
+  - `June 23. 1902..` → `June 23. 1902.`
+- **r1-007** — date header: double period
+  - `June 24. 1902..` → `June 24. 1902.`
+- **r1-008** — date header: double period
+  - `June 25. 1902..` → `June 25. 1902.`
+- **r1-009** — date header: double period
+  - `July 7. 1902..` → `July 7. 1902.`
+- **r1-010** — date header: double period
+  - `Aug. 2. 1902..` → `Aug. 2. 1902.`
+- **r1-011** — date header: double period
+  - `October 26. 1902..` → `October 26. 1902.`
+- **r1-012** — date header: double period
+  - `Oct. 20 [28]. 1902..` → `Oct. 20 [28]. 1902.`
+- **r1-013** — date header: double period
+  - `Nov. 6. 1902..` → `Nov. 6. 1902.`
+- **r1-014** — date header: double period
+  - `Nov. 14. 1902..` → `Nov. 14. 1902.`
+- **r1-015** — date header: double period
+  - `Jan. 1. 1903..` → `Jan. 1. 1903.`
+- **r1-016** — date header: stray comma
+  - `May 8. 1902.,` → `May 8. 1902.`
+- **r1-017** — date header: stray comma
+  - `May 10. 1902.,` → `May 10. 1902.`
+- **r1-018** — date header: stray comma
+  - `May 12. 1902.,` → `May 12. 1902.`
+- **r1-019** — date header: stray comma
+  - `May 16. 1902.,` → `May 16. 1902.`
+- **r1-020** — date header: stray comma
+  - `May 17. 1902.,` → `May 17. 1902.`
+- **r1-021** — date header: stray comma
+  - `May 18. 1902.,` → `May 18. 1902.`
+- **r1-022** — date header: stray comma
+  - `May [19] 20. 1902.,` → `May [19] 20. 1902.`
+- **r1-023** — date header: stray comma
+  - `Tuesday May 20. 1902.,` → `Tuesday May 20. 1902.`
+- **r1-024** — date header: stray comma
+  - `May 24. 1902.,` → `May 24. 1902.`
+- **r1-025** — date header: stray comma
+  - `May 26. 1902.,` → `May 26. 1902.`
+- **r1-026** — date header: stray comma
+  - `June 3. 1902.,` → `June 3. 1902.`
+- **r1-027** — date header: stray comma
+  - `June 4. 1902.,` → `June 4. 1902.`
+- **r1-028** — date header: stray comma
+  - `June 6. 1902.,` → `June 6. 1902.`
+- **r1-029** — weekday/date mismatch (Friday was 23 May) + stray comma
+  - `Friday May 22. 1902.,` → `Friday May 22 [23]. 1902.`
+- **r1-030** — weekday/date mismatch (Monday was 4 Aug) + double period
+  - `Monday, Aug. 5. 1902..` → `Monday, Aug. 5 [4]. 1902.`
+- **r1-031** — weekday/date mismatch (Tuesday was 15 Sept)
+  - `Tuesday Sept. 14. 1903.` → `Tuesday Sept. 14 [15]. 1903.`
+- **r1-032** — wrong page marker + stray comma
+  - `[p025] Friday May 9. 1902.,` → `[p035] Friday May 9. 1902.`
+- **r1-033** — wrong page marker
+  - `pert young [p084] beauty` → `pert young [p092] beauty`
+- **r1-034** — duplicate [p229]: protect the inline one
+  - `most [p229] cordial` → `most [p229x] cordial`
+- **r1-035** — duplicate [p229]: standalone marker is p. 228
+  - `[p229]` → `[p228]`
+- **r1-036** — duplicate [p229]: restore the inline one
+  - `[p229x]` → `[p229]`
+- **r1-037** — index page marker
+  - `[p093. b] [an index to the diary of 1902-1903]` → `[93b Index]`
+- **r1-038** p.62 — poem introduction
+  - `‘To her husband’, runs` → `‘To her husband’, runs:`
+- **r1-039** p.62 — poem quotes
+  - `You cannot expect him to kiss and be kind` → `“You cannot expect him to kiss and be kind`
+- **r1-040** p.62 — poem quotes
+  - `When the state of the pig-trade engrosses his mind. [p063]` → `“When the state of the pig-trade engrosses his mind.” [p063]`
+- **r1-041** p.185 — garbage after date header + double space
+  - `Sunday, March  29. 1903. Pamina24!` → `Sunday, March 29. 1903.`
+- **r1-042** p.133 — missing date header (Saturday 10 Jan 1903)
+  - `I Tatti Took the girls` → `Saturday, Jan. 10. 1903. Took the girls`
+- **r1-043** — typo / missing period / capitalisation
+  - `air id doing` → `air is doing`
+- **r1-044** — typo / missing period / capitalisation
+  - `Ten Bernhard and I` → `Then Bernhard and I`
+- **r1-045** — typo / missing period / capitalisation
+  - `to Bernhard. he advised` → `to Bernhard. He advised`
+- **r1-046** — typo / missing period / capitalisation
+  - `if then. he says` → `if then. He says`
+- **r1-047** — typo / missing period / capitalisation
+  - `Miss Anna Head. we found` → `Miss Anna Head. We found`
+- **r1-048** — typo / missing period / capitalisation
+  - `to the Uffizi They were` → `to the Uffizi. They were`
+- **r1-049** — typo / missing period / capitalisation
+  - `at the Bargello The girls` → `at the Bargello. The girls`
+- **r1-050** — typo / missing period / capitalisation
+  - `other things He needs` → `other things. He needs`
+- **r1-051** — typo / missing period / capitalisation
+  - `on ’tic’ The result` → `on ’tic’. The result`
+- **r1-s01** p.26 — paragraph broken mid-sentence
+  - `One day we drove to Cetinale,` → `<join with next paragraph>`
+- **r1-s02** p.145 — paragraph broken mid-sentence
+  - `They slept late. Calderoni came to lunch.` → `<join with next paragraph>`
+- **r1-s03** p.159 — paragraph broken mid-sentence
+  - `confessed to the sensation (not belief) that they were` → `<join with next paragraph>`
+- **r1-s04** p.181 — paragraph broken mid-sentence
+  - `two daughters of Senator Jones, and a Mrs.` → `<join with next paragraph>`
+- **r1-s05** p.185 — stray fragment
+  - `Pa` → `<paragraph removed>`
+- **r1-s06** p.133 — date header on its own line
+  - `Saturday, Jan. 10. 1903. Took the girls` → `<new paragraph before> Took the girls`
+
+## Skipped / needs manual review (0)
+

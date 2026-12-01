@@ -1,0 +1,261 @@
+[
+  {
+    "id": "r1-001",
+    "page": null,
+    "note": "spelling",
+    "find": "Glazonnoff symphony",
+    "replace": "Glazunoff symphony"
+  },
+  {
+    "id": "r1-002",
+    "page": null,
+    "note": "illegible name resolved by reviewer",
+    "find": "Hodgon, ??? Tarbell",
+    "replace": "Hodgon, Emerson, Tarbell"
+  },
+  {
+    "id": "r1-003",
+    "page": null,
+    "note": "punctuation",
+    "find": "“open to the public”. and so",
+    "replace": "“open to the public”, and so"
+  },
+  {
+    "id": "r1-004",
+    "page": null,
+    "note": "missing period",
+    "find": "really monstrous If",
+    "replace": "really monstrous. If"
+  },
+  {
+    "id": "r1-005",
+    "page": null,
+    "note": "missing period",
+    "find": "took a banana He stepped",
+    "replace": "took a banana. He stepped"
+  },
+  {
+    "id": "r1-006",
+    "page": null,
+    "note": "capitalisation",
+    "find": "really great. we saw",
+    "replace": "really great. We saw"
+  },
+  {
+    "id": "r1-007",
+    "page": null,
+    "note": "typo",
+    "find": "I ever meet.",
+    "replace": "I ever met."
+  },
+  {
+    "id": "r1-008",
+    "page": null,
+    "note": "Mr./Mrs. swapped",
+    "find": "Mrs. Marquand’s few pictures for their benefit. Mr. Marquand is really delightful.",
+    "replace": "Mr. Marquand’s few pictures for their benefit. Mrs. Marquand is really delightful."
+  },
+  {
+    "id": "r1-009",
+    "page": null,
+    "note": "Mr./Mrs. swapped",
+    "find": "intelligent, Mrs. Marquand [102]",
+    "replace": "intelligent. Mr. Marquand [102]"
+  },
+  {
+    "id": "r1-010",
+    "page": null,
+    "note": "editorial [190] was parsed as page marker 190",
+    "find": "Wednesday Dec. 2. [190]3 Somerset Hotel. Boston",
+    "replace": "Wednesday Dec. 2. 03. Somerset Hotel. Boston"
+  },
+  {
+    "id": "r1-011",
+    "page": null,
+    "note": "editorial [190] was parsed as page marker 190",
+    "find": "Friday Dec. 4. [190]3. Guernsey Hall",
+    "replace": "Friday Dec. 4. 03. Guernsey Hall"
+  },
+  {
+    "id": "r1-012",
+    "page": null,
+    "note": "verse quotes",
+    "find": "The moon is hanging in the Western sky Like a cutting from a large thumbnail",
+    "replace": "“The moon is hanging in the Western sky “Like a cutting from a large thumbnail”"
+  },
+  {
+    "id": "r1-013",
+    "page": null,
+    "note": "title quotes",
+    "find": "Kugler entitled The South",
+    "replace": "Kugler entitled “The South”"
+  },
+  {
+    "id": "r1-014",
+    "page": null,
+    "note": "verse quotes",
+    "find": "brown fewer! She was never",
+    "replace": "brown fewer! “She was never"
+  },
+  {
+    "id": "r1-015",
+    "page": 40,
+    "note": "number the list (reviewer)",
+    "find": "Gentile da Fabriano Madonna.",
+    "replace": "1. Gentile da Fabriano Madonna."
+  },
+  {
+    "id": "r1-016",
+    "page": 40,
+    "note": "number the list (reviewer)",
+    "find": "Neroccio Annunciation.",
+    "replace": "2. Neroccio Annunciation."
+  },
+  {
+    "id": "r1-017",
+    "page": 40,
+    "note": "number the list (reviewer)",
+    "find": "Pollajuolo, Hercules and Deianira",
+    "replace": "3. Pollajuolo, Hercules and Deianira"
+  },
+  {
+    "id": "r1-018",
+    "page": 40,
+    "note": "number the list (reviewer)",
+    "find": "P. Lorenzetti: Assunta",
+    "replace": "4. P. Lorenzetti: Assunta"
+  },
+  {
+    "id": "r1-019",
+    "page": 40,
+    "note": "number the list (reviewer)",
+    "find": "Simone Martini - St. Martin",
+    "replace": "7. Simone Martini - St. Martin"
+  },
+  {
+    "id": "r1-020",
+    "page": 40,
+    "note": "number the list (reviewer)",
+    "find": "Benvenuto [di Giovanni], Madonna",
+    "replace": "8. Benvenuto [di Giovanni], Madonna"
+  },
+  {
+    "id": "r1-021",
+    "page": 40,
+    "note": "number the list (reviewer)",
+    "find": "Benvenuto [di Giovanni], Love Bound ",
+    "replace": "9. Benvenuto [di Giovanni], Love Bound "
+  },
+  {
+    "id": "r1-022",
+    "page": 40,
+    "note": "number the list (reviewer)",
+    "find": "Girolamo da Cremona. Nativity.",
+    "replace": "10. Girolamo da Cremona. Nativity."
+  },
+  {
+    "id": "r1-023",
+    "page": 40,
+    "note": "number the list (reviewer)",
+    "find": "Ghirlandajo Woman’s Head",
+    "replace": "11. Ghirlandajo Woman’s Head"
+  },
+  {
+    "id": "r1-024",
+    "page": 40,
+    "note": "number the list (reviewer)",
+    "find": "Sano, Ad[oration] of Magi",
+    "replace": "12. Sano, Ad[oration] of Magi"
+  },
+  {
+    "id": "r1-025",
+    "page": 40,
+    "note": "number the list (reviewer)",
+    "find": "Sano, Coronation",
+    "replace": "13. Sano, Coronation"
+  },
+  {
+    "id": "r1-026",
+    "page": 40,
+    "note": "number the list (reviewer)",
+    "find": "Giovanni di Paolo.",
+    "replace": "14. Giovanni di Paolo."
+  },
+  {
+    "id": "r1-027",
+    "page": null,
+    "note": "date-first header, as in the rest of the diary",
+    "find": "Germantown, Sunday March 6. 04",
+    "replace": "Sunday March 6. 04. Germantown"
+  },
+  {
+    "id": "r1-028",
+    "page": null,
+    "note": "date-first header, as in the rest of the diary",
+    "find": "Germantown, Monday March 7. 04",
+    "replace": "Monday March 7. 04. Germantown"
+  },
+  {
+    "id": "r1-029",
+    "page": null,
+    "note": "date-first header, as in the rest of the diary",
+    "find": "Germantown, Tuesday March 8. 04",
+    "replace": "Tuesday March 8. 04. Germantown"
+  },
+  {
+    "id": "r1-030",
+    "page": null,
+    "note": "date-first header, as in the rest of the diary",
+    "find": "Plaza Hotel, New York, Wednesday March 9. 04",
+    "replace": "Wednesday March 9. 04. Plaza Hotel, New York"
+  },
+  {
+    "id": "r1-031",
+    "page": null,
+    "note": "date-first header, as in the rest of the diary",
+    "find": "Plaza Hotel, New York, Thursday March 10. 04",
+    "replace": "Thursday March 10. 04. Plaza Hotel, New York"
+  },
+  {
+    "id": "r1-032",
+    "page": null,
+    "note": "date-first header, as in the rest of the diary",
+    "find": "Plaza Hotel, New York, Friday March 11. 04",
+    "replace": "Friday March 11. 04. Plaza Hotel, New York"
+  },
+  {
+    "id": "r1-033",
+    "page": null,
+    "note": "date-first header, as in the rest of the diary",
+    "find": "Plaza Hotel, New York, Saturday March 12. 04",
+    "replace": "Saturday March 12. 04. Plaza Hotel, New York"
+  },
+  {
+    "id": "r1-034",
+    "page": null,
+    "note": "date-first header, as in the rest of the diary",
+    "find": "Plaza Hotel, New York, Sunday March 13. 04",
+    "replace": "Sunday March 13. 04. Plaza Hotel, New York"
+  },
+  {
+    "id": "r1-035",
+    "page": null,
+    "note": "date-first header, as in the rest of the diary",
+    "find": "S. S. Kaiser Wilhelm II, North German Lloyd, Monday March 14. 04",
+    "replace": "Monday March 14. 04. S. S. Kaiser Wilhelm II, North German Lloyd"
+  },
+  {
+    "id": "r1-036",
+    "page": null,
+    "note": "date-first header, as in the rest of the diary",
+    "find": "44 Grosvenor Road, London, Monday March 21. 04",
+    "replace": "Monday March 21. 04. 44 Grosvenor Road, London"
+  },
+  {
+    "id": "r1-037",
+    "page": null,
+    "note": "date-first header, as in the rest of the diary",
+    "find": "I Tatti, Settignano, Monday, April 4. 04",
+    "replace": "Monday, April 4. 04. I Tatti, Settignano"
+  }
+]

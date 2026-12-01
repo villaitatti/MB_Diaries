@@ -1,0 +1,30 @@
+[
+  {
+    "id": "r1-u01",
+    "page": null,
+    "note": "underline (reviewer)",
+    "context": "came and took us to Fenway C",
+    "target": "Fenway Court"
+  },
+  {
+    "id": "r1-u02",
+    "page": null,
+    "note": "underline (reviewer)",
+    "context": "- mostly horrors masquerading",
+    "target": "horrors"
+  },
+  {
+    "id": "r1-u03",
+    "page": null,
+    "note": "italic -> underline",
+    "context": "Museum and insisted",
+    "target": "insisted"
+  },
+  {
+    "id": "r1-u04",
+    "page": null,
+    "note": "italic -> underline",
+    "context": "wild to buy",
+    "target": "wild"
+  }
+]

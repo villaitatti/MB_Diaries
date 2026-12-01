@@ -1,0 +1,45 @@
+[
+  {
+    "id": "r1-s01",
+    "page": 26,
+    "note": "paragraph broken mid-sentence",
+    "op": "join_next",
+    "anchor": "One day we drove to Cetinale,"
+  },
+  {
+    "id": "r1-s02",
+    "page": 145,
+    "note": "paragraph broken mid-sentence",
+    "op": "join_next",
+    "anchor": "They slept late. Calderoni came to lunch."
+  },
+  {
+    "id": "r1-s03",
+    "page": 159,
+    "note": "paragraph broken mid-sentence",
+    "op": "join_next",
+    "anchor": "confessed to the sensation (not belief) that they were"
+  },
+  {
+    "id": "r1-s04",
+    "page": 181,
+    "note": "paragraph broken mid-sentence",
+    "op": "join_next",
+    "anchor": "two daughters of Senator Jones, and a Mrs."
+  },
+  {
+    "id": "r1-s05",
+    "page": 185,
+    "note": "stray fragment",
+    "op": "delete_paragraph",
+    "text": "Pa"
+  },
+  {
+    "id": "r1-s06",
+    "page": 133,
+    "note": "date header on its own line",
+    "op": "split_before",
+    "anchor": "Saturday, Jan. 10. 1903. Took the girls",
+    "at": "Took the girls"
+  }
+]

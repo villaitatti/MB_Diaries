@@ -37,6 +37,7 @@ import os
 from datetime import datetime, timezone
 
 from docx import Document
+from docx.oxml.ns import qn
 
 
 def _paragraph_text_and_spans(paragraph):
@@ -293,6 +294,34 @@ def _join_with_next_paragraph(document, paragraph):
   return True
 
 
+def _split_paragraph_before(paragraph, at):
+  """Move everything from the single occurrence of `at` onwards into a new
+  paragraph (same paragraph properties) inserted right after. Whitespace at the
+  seam is dropped. Returns False if `at` is not exactly once in the paragraph."""
+  full_text, spans = _paragraph_text_and_spans(paragraph)
+  if full_text.count(at) != 1:
+    return False
+  offset = full_text.index(at)
+  run_idx, run_start, _ = _run_containing(spans, offset)
+  run = paragraph.runs[run_idx]
+  tail_run = _split_run_around(run, run.text[offset - run_start:])
+
+  new_p = copy.deepcopy(paragraph._p)
+  for child in list(new_p):
+    if child.tag != qn("w:pPr"):
+      new_p.remove(child)
+  paragraph._p.addnext(new_p)
+  moving = [tail_run._r] + list(tail_run._r.itersiblings())
+  for element in moving:
+    new_p.append(element)
+
+  tail_run.text = tail_run.text.lstrip()
+  head_runs = [r for r in paragraph.runs if r.text]
+  if head_runs:
+    head_runs[-1].text = head_runs[-1].text.rstrip()
+  return True
+
+
 def _clear_run_format(run, remove):
   for flag in remove:
     attribute = _FORMAT_ATTRIBUTES.get(flag)
@@ -310,6 +339,8 @@ def apply_structure_fixes(document, fixes):
     join_next        {anchor}          -- the paragraph containing `anchor` (once
                                          in the document) absorbs the next
                                          non-empty paragraph; the break is removed.
+    split_before     {anchor, at}      -- split the paragraph containing `anchor`
+                                         so `at` (once in it) starts a new one.
     delete_paragraph {text}            -- remove the paragraph whose whole
                                          (stripped) text equals `text`.
     clear_format     {context, target,
@@ -339,6 +370,19 @@ def apply_structure_fixes(document, fixes):
         result["occurrences"] = count
       else:
         ok = _join_with_next_paragraph(document, paragraph)
+        result["status"] = "APPLIED" if ok else "FAILED_TO_APPLY"
+
+    elif op == "split_before":
+      anchor, at = fix["anchor"], fix["at"]
+      result["find"] = anchor
+      result["replace"] = f"<new paragraph before> {at}"
+      paragraph, count = _find_unique_paragraph(
+          document, lambda p: anchor in _paragraph_full_text(p))
+      if paragraph is None:
+        result["status"] = "NOT_FOUND" if not count else "AMBIGUOUS"
+        result["occurrences"] = count
+      else:
+        ok = _split_paragraph_before(paragraph, at)
         result["status"] = "APPLIED" if ok else "FAILED_TO_APPLY"
 
     elif op == "delete_paragraph":

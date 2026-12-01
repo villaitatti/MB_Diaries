@@ -50,8 +50,8 @@ from assets.scripts.convert import convert2vec
 # at import time, even though NER is dormant).
 import script as pipeline  # noqa: E402
 
-# Same path script.py's exec() hardcodes for its app_path argument.
-DEFAULT_APP_PATH = "/Users/gspinaci/projects/mb_diaries/apps/MB_Diaries-app"
+# Same MB_APP_PATH (from .env) that script.py's exec() uses for its app_path argument.
+DEFAULT_APP_PATH = os.environ.get("MB_APP_PATH")
 
 
 def _regex_overrides_from_launch_json(path=".vscode/launch.json"):

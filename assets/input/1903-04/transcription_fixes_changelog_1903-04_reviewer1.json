@@ -1,0 +1,1055 @@
+{
+  "generated_at": "2026-12-01T10:24:17.309411+00:00",
+  "docx": "assets/input/1903-04/1903-04.docx",
+  "fixes_file": "assets/input/1903-04/1903-04_fixes_reviewer1.json",
+  "results": [
+    {
+      "id": "r1-001",
+      "page": null,
+      "note": "spelling",
+      "find": "Glazonnoff symphony",
+      "replace": "Glazunoff symphony",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-002",
+      "page": null,
+      "note": "illegible name resolved by reviewer",
+      "find": "Hodgon, ??? Tarbell",
+      "replace": "Hodgon, Emerson, Tarbell",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-003",
+      "page": null,
+      "note": "punctuation",
+      "find": "“open to the public”. and so",
+      "replace": "“open to the public”, and so",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-004",
+      "page": null,
+      "note": "missing period",
+      "find": "really monstrous If",
+      "replace": "really monstrous. If",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-005",
+      "page": null,
+      "note": "missing period",
+      "find": "took a banana He stepped",
+      "replace": "took a banana. He stepped",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-006",
+      "page": null,
+      "note": "capitalisation",
+      "find": "really great. we saw",
+      "replace": "really great. We saw",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-007",
+      "page": null,
+      "note": "typo",
+      "find": "I ever meet.",
+      "replace": "I ever met.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-008",
+      "page": null,
+      "note": "Mr./Mrs. swapped",
+      "find": "Mrs. Marquand’s few pictures for their benefit. Mr. Marquand is really delightful.",
+      "replace": "Mr. Marquand’s few pictures for their benefit. Mrs. Marquand is really delightful.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-009",
+      "page": null,
+      "note": "Mr./Mrs. swapped",
+      "find": "intelligent, Mrs. Marquand [102]",
+      "replace": "intelligent. Mr. Marquand [102]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-010",
+      "page": null,
+      "note": "editorial [190] was parsed as page marker 190",
+      "find": "Wednesday Dec. 2. [190]3 Somerset Hotel. Boston",
+      "replace": "Wednesday Dec. 2. 03. Somerset Hotel. Boston",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-011",
+      "page": null,
+      "note": "editorial [190] was parsed as page marker 190",
+      "find": "Friday Dec. 4. [190]3. Guernsey Hall",
+      "replace": "Friday Dec. 4. 03. Guernsey Hall",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-012",
+      "page": null,
+      "note": "verse quotes",
+      "find": "The moon is hanging in the Western sky Like a cutting from a large thumbnail",
+      "replace": "“The moon is hanging in the Western sky “Like a cutting from a large thumbnail”",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-013",
+      "page": null,
+      "note": "title quotes",
+      "find": "Kugler entitled The South",
+      "replace": "Kugler entitled “The South”",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-014",
+      "page": null,
+      "note": "verse quotes",
+      "find": "brown fewer! She was never",
+      "replace": "brown fewer! “She was never",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-015",
+      "page": 40,
+      "note": "number the list (reviewer)",
+      "find": "Gentile da Fabriano Madonna.",
+      "replace": "1. Gentile da Fabriano Madonna.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-016",
+      "page": 40,
+      "note": "number the list (reviewer)",
+      "find": "Neroccio Annunciation.",
+      "replace": "2. Neroccio Annunciation.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-017",
+      "page": 40,
+      "note": "number the list (reviewer)",
+      "find": "Pollajuolo, Hercules and Deianira",
+      "replace": "3. Pollajuolo, Hercules and Deianira",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-018",
+      "page": 40,
+      "note": "number the list (reviewer)",
+      "find": "P. Lorenzetti: Assunta",
+      "replace": "4. P. Lorenzetti: Assunta",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-019",
+      "page": 40,
+      "note": "number the list (reviewer)",
+      "find": "Simone Martini - St. Martin",
+      "replace": "7. Simone Martini - St. Martin",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-020",
+      "page": 40,
+      "note": "number the list (reviewer)",
+      "find": "Benvenuto [di Giovanni], Madonna",
+      "replace": "8. Benvenuto [di Giovanni], Madonna",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-021",
+      "page": 40,
+      "note": "number the list (reviewer)",
+      "find": "Benvenuto [di Giovanni], Love Bound ",
+      "replace": "9. Benvenuto [di Giovanni], Love Bound ",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-022",
+      "page": 40,
+      "note": "number the list (reviewer)",
+      "find": "Girolamo da Cremona. Nativity.",
+      "replace": "10. Girolamo da Cremona. Nativity.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-023",
+      "page": 40,
+      "note": "number the list (reviewer)",
+      "find": "Ghirlandajo Woman’s Head",
+      "replace": "11. Ghirlandajo Woman’s Head",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-024",
+      "page": 40,
+      "note": "number the list (reviewer)",
+      "find": "Sano, Ad[oration] of Magi",
+      "replace": "12. Sano, Ad[oration] of Magi",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-025",
+      "page": 40,
+      "note": "number the list (reviewer)",
+      "find": "Sano, Coronation",
+      "replace": "13. Sano, Coronation",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-026",
+      "page": 40,
+      "note": "number the list (reviewer)",
+      "find": "Giovanni di Paolo.",
+      "replace": "14. Giovanni di Paolo.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-027",
+      "page": null,
+      "note": "date-first header, as in the rest of the diary",
+      "find": "Germantown, Sunday March 6. 04",
+      "replace": "Sunday March 6. 04. Germantown",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-028",
+      "page": null,
+      "note": "date-first header, as in the rest of the diary",
+      "find": "Germantown, Monday March 7. 04",
+      "replace": "Monday March 7. 04. Germantown",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-029",
+      "page": null,
+      "note": "date-first header, as in the rest of the diary",
+      "find": "Germantown, Tuesday March 8. 04",
+      "replace": "Tuesday March 8. 04. Germantown",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-030",
+      "page": null,
+      "note": "date-first header, as in the rest of the diary",
+      "find": "Plaza Hotel, New York, Wednesday March 9. 04",
+      "replace": "Wednesday March 9. 04. Plaza Hotel, New York",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-031",
+      "page": null,
+      "note": "date-first header, as in the rest of the diary",
+      "find": "Plaza Hotel, New York, Thursday March 10. 04",
+      "replace": "Thursday March 10. 04. Plaza Hotel, New York",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-032",
+      "page": null,
+      "note": "date-first header, as in the rest of the diary",
+      "find": "Plaza Hotel, New York, Friday March 11. 04",
+      "replace": "Friday March 11. 04. Plaza Hotel, New York",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-033",
+      "page": null,
+      "note": "date-first header, as in the rest of the diary",
+      "find": "Plaza Hotel, New York, Saturday March 12. 04",
+      "replace": "Saturday March 12. 04. Plaza Hotel, New York",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-034",
+      "page": null,
+      "note": "date-first header, as in the rest of the diary",
+      "find": "Plaza Hotel, New York, Sunday March 13. 04",
+      "replace": "Sunday March 13. 04. Plaza Hotel, New York",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-035",
+      "page": null,
+      "note": "date-first header, as in the rest of the diary",
+      "find": "S. S. Kaiser Wilhelm II, North German Lloyd, Monday March 14. 04",
+      "replace": "Monday March 14. 04. S. S. Kaiser Wilhelm II, North German Lloyd",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-036",
+      "page": null,
+      "note": "date-first header, as in the rest of the diary",
+      "find": "44 Grosvenor Road, London, Monday March 21. 04",
+      "replace": "Monday March 21. 04. 44 Grosvenor Road, London",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-037",
+      "page": null,
+      "note": "date-first header, as in the rest of the diary",
+      "find": "I Tatti, Settignano, Monday, April 4. 04",
+      "replace": "Monday, April 4. 04. I Tatti, Settignano",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-u01",
+      "page": null,
+      "note": "underline (reviewer)",
+      "find": "Fenway Court",
+      "replace": "<underline>Fenway Court</underline>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-u02",
+      "page": null,
+      "note": "underline (reviewer)",
+      "find": "horrors",
+      "replace": "<underline>horrors</underline>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-u03",
+      "page": null,
+      "note": "italic -> underline",
+      "find": "insisted",
+      "replace": "<underline>insisted</underline>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-u04",
+      "page": null,
+      "note": "italic -> underline",
+      "find": "wild",
+      "replace": "<underline>wild</underline>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s001",
+      "page": null,
+      "note": "italic -> underline",
+      "find": "insisted",
+      "replace": "<clear italic>insisted</clear>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s002",
+      "page": null,
+      "note": "italic -> underline",
+      "find": "wild",
+      "replace": "<clear italic>wild</clear>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s003",
+      "page": null,
+      "note": "should not be underlined",
+      "find": "Mr.",
+      "replace": "<clear underline>Mr.</clear>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s004",
+      "page": null,
+      "note": "should not be underlined",
+      "find": "Bispham",
+      "replace": "<clear underline>Bispham</clear>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s005",
+      "page": null,
+      "note": "should not be italic",
+      "find": "The Nation",
+      "replace": "<clear italic>The Nation</clear>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s006",
+      "page": null,
+      "note": "header/verse on its own line",
+      "find": "Wednesday Dec. 2. 03. Somerset Hotel. Boston",
+      "replace": "<new paragraph before> Shopped, Bernhard having",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s007",
+      "page": null,
+      "note": "header/verse on its own line",
+      "find": "Tuesday March 8. 04. Germantown",
+      "replace": "<new paragraph before> Saw oculist",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s008",
+      "page": null,
+      "note": "header/verse on its own line",
+      "find": "Saturday March 12. 04. Plaza Hotel",
+      "replace": "<new paragraph before> Used up of course",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s009",
+      "page": null,
+      "note": "header/verse on its own line",
+      "find": "Sunday March 13. 04. Plaza Hotel",
+      "replace": "<new paragraph before> Jacacci came, boring",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s010",
+      "page": null,
+      "note": "header/verse on its own line",
+      "find": "Monday, April 4. 04. I Tatti",
+      "replace": "<new paragraph before> Was fearfully seasick",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s011",
+      "page": null,
+      "note": "header/verse on its own line",
+      "find": "“The moon is hanging",
+      "replace": "<new paragraph before> “Like a cutting",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s012",
+      "page": null,
+      "note": "header/verse on its own line",
+      "find": "Kugler entitled “The South”",
+      "replace": "<new paragraph before> “The South”",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s013",
+      "page": null,
+      "note": "header/verse on its own line",
+      "find": "“Alas for the South",
+      "replace": "<new paragraph before> “She was never",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s014",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 6)",
+      "find": "very beautiful and Turner - Whistler-esque as",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s015",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 13)",
+      "find": "dollar bill we must give it to our porter for",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s016",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 31)",
+      "find": "noon, and we had a great deal of general talk",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s017",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 38)",
+      "find": " athletic Gibson girl, very simple. We played",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s018",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 42)",
+      "find": "s about the “goings-on” of the idle rich here",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s019",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 43)",
+      "find": "for a barrel-organ concert.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s020",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 53)",
+      "find": "fened and dazed by the noise and swiftness of",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s021",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 58)",
+      "find": "rejoices in an Orchestrelle.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s022",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 65)",
+      "find": "ore, the philosopher. We met a beautiful Mrs.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s023",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 71)",
+      "find": "at remains in my mind as a horror. He went to",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s024",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 79)",
+      "find": "Virginia learning the accent. But the play of",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s025",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 92)",
+      "find": "m fiction in romancing about herself. But she",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s026",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 139)",
+      "find": "ew York at 9.30. Hutchins Hapgood met him and",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s027",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 141)",
+      "find": "ibutions authoritatively contradicted.” Prof.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s028",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 142)",
+      "find": "d horrified me, for no matter what out-of-the",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s029",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 144)",
+      "find": " Randall, the photographer, who took me under",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s030",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 148)",
+      "find": " that Lady Lou is in raptures over the review",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s031",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 149)",
+      "find": "a new divine incarnation.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s032",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 153)",
+      "find": "e went on to Mrs. Gardner’s at Green Hill. We",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s033",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 155)",
+      "find": "he is secretary to the Director of the Museum",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s034",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 160)",
+      "find": "rs. Barrett Wendell (out) and Mrs. Perry, who",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s035",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 164)",
+      "find": "vilege it was - what wonderful people you are",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s036",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 170)",
+      "find": " copy by the “Maître de Flémalle”. He brought",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s037",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 181)",
+      "find": " Miss Osgood, whom we found simply detestable",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s038",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 201)",
+      "find": ", and hurt him too. They are all purchases of",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s039",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 206)",
+      "find": "ith Mr. Loeb to Green Hill for lunch, and Mr.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s040",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 208)",
+      "find": "amily dinner at Dorchester, with a clever but",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s041",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 223)",
+      "find": " on Mrs. Willard and Mrs. West, and there met",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s042",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 236)",
+      "find": "bridge, I [081] left cards on people who were",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s043",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 253)",
+      "find": "Conte Campello called in the evening. Wrote a",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s044",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 264)",
+      "find": " rest of the time. She took us first to a Mr.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s045",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 266)",
+      "find": "tudio and feigned interest in her so horrible",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s046",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 271)",
+      "find": ". He is a delightful person to talk with. Mr.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s047",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 275)",
+      "find": "and then went to dine with the Robinsons, who",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s048",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 280)",
+      "find": "t Hale’s to a family lunch, the old patriarch",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s049",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 314)",
+      "find": "and her doctor have never known what seemed a",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s050",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 316)",
+      "find": "hat Tucker Burr told me. He telephoned to the",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s051",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 322)",
+      "find": "Decoration is really original.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s052",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 331)",
+      "find": "r called, and then Ned Warren, who remained 2",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s053",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 335)",
+      "find": "see me), the Dunnes (Mrs. Abbott too ill) and",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s054",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 338)",
+      "find": "better than anyone else’s.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s055",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 339)",
+      "find": "Kenyon Cox and Miss Eisham.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s056",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 349)",
+      "find": "laenzer’s, and then to lunch with La Farge at",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s057",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 362)",
+      "find": "nothing whatever to do with its sale.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s058",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 369)",
+      "find": "good, that he is delightful. His brother, Mr.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s059",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 374)",
+      "find": "h. I called on Miss Chanler, and then went to",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s060",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 379)",
+      "find": "guests. Remarkable cuisine.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s061",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 380)",
+      "find": "other guest, said that an evening there, when",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s062",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 385)",
+      "find": " Parsifal - a dreary bore - and Bernhard went",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s063",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 397)",
+      "find": "pictures in the morning. Then we saw Florence",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s064",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 398)",
+      "find": " a visit to the Metropolitan. There [134] Mr.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s065",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 411)",
+      "find": " had been going on for two weeks. All Chicago",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s066",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 420)",
+      "find": " Deering at the Club, and then went with Mrs.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s067",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 421)",
+      "find": "ewer (I forget the name of the paper) and Mr.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s068",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 423)",
+      "find": "hile B.B. and Lovett had a smoke and talk. It",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s069",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 431)",
+      "find": "h fresh strawberries. It must have cost about",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s070",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 435)",
+      "find": "we were having only the dregs!",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s071",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 453)",
+      "find": "ned with a Mr. and Mrs. Carlton Sprague, very",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s072",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 460)",
+      "find": "), and a dinner given by her at her club. Mr.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s073",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 467)",
+      "find": "I can never forget it!",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s074",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 483)",
+      "find": "to Elkins Park, to see Mr. Widener’s pictures",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s075",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 495)",
+      "find": "but eyes gave out.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s076",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 506)",
+      "find": "to be enormously successful.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s077",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 508)",
+      "find": "ocial feature”, and heard, as the people were",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s078",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 516)",
+      "find": "ardanapalian in its luxury, but it is hideous",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s079",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 523)",
+      "find": "pers of the courage and spirit with which the",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s080",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 524)",
+      "find": "terrific loss. Wandered disconsolately about,",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s081",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 533)",
+      "find": "see Mr. Samuel Ward’s things - Miss Norton of",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s082",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 535)",
+      "find": " Upton, and then met B.B. at Miss Hale’s. Mr.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s083",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 538)",
+      "find": "to see Mr. Waggaman’s collection this morning",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s084",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 545)",
+      "find": "called on us - Catholics.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s085",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 550)",
+      "find": "Gérome, Cabanel, Bouguereau!",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s086",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 553)",
+      "find": " went over the Congressional Library with Mr.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s087",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 571)",
+      "find": "ickerson. Then he carried B.B. off to see Dr.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s088",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 578)",
+      "find": "e us a charming reception at her Palace, with",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s089",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 587)",
+      "find": "B.B. buyer for the Museum.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s090",
+      "page": null,
+      "note": "paragraph broken mid-sentence (orig. paragraph 598)",
+      "find": " at the house of Mamie and tom Morton, such a",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    }
+  ]
+}

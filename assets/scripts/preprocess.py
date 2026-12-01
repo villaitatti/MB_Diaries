@@ -11,6 +11,7 @@ import re
 import sys
 
 from docx import Document
+from docx.oxml.ns import qn
 
 from .fix_transcription_issues import _split_run_around
 
@@ -20,10 +21,13 @@ _MONTH = r'(?:Christmas|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)'
 # names a month. shortcut: matches English weekday-first headers only, extend if
 # another diary writes dates differently.
 _HEADER = re.compile(rf'^\s*{_WEEKDAY}\b.*\b{_MONTH}', re.IGNORECASE)
+# Place-first headers ("I Tatti, Wednesday, Mar. 18. 1903."): a year is required so
+# ordinary sentences that mention a weekday after a comma are not caught.
+_PLACE_HEADER = re.compile(rf'^\s*[A-Z].{{0,60}}?,\s*{_WEEKDAY}\b.*\b{_MONTH}.*\b(?:1[89]\d\d|0\d)\b', re.IGNORECASE)
 _MAX_HEADER_LEN = 80
 # A header may share its paragraph with a leading page marker ("[0102] Tuesday ...")
 # and a stray "x"; only the part after them is underlined.
-_PREFIX = re.compile(r'^\s*\[\d+\]\s*(?:x\s+)?')
+_PREFIX = re.compile(r'^\s*\[p?\d+\]\s*(?:x\s+)?')
 
 
 def underline_dates(docx_path):
@@ -35,7 +39,7 @@ def underline_dates(docx_path):
     start = prefix.end() if prefix else 0
     text = p.text[start:].strip()
     runs = [r for r in p.runs if r.text]
-    if not (text and len(text) <= _MAX_HEADER_LEN and _HEADER.match(text) and runs):
+    if not (text and len(text) <= _MAX_HEADER_LEN and (_HEADER.match(text) or _PLACE_HEADER.match(text)) and runs):
       continue
     if prefix:
       # shortcut: the header must sit inside one run; otherwise skipped, fix by hand
@@ -60,8 +64,35 @@ def underline_dates(docx_path):
   return changed
 
 
+def unwrap_hyperlinks(docx_path):
+  """Unwrap Google Docs heading-anchor hyperlinks so their text (often a single space) is not
+  dropped by python-docx `paragraph.runs`. Digit-only hyperlinks are footnote numbers and are kept
+  hidden on purpose. Returns the list of unwrapped texts."""
+  doc = Document(docx_path)
+  changed = []
+  for p in doc.paragraphs:
+    for link in list(p._p.iterchildren(qn('w:hyperlink'))):
+      text = ''.join(t.text or '' for t in link.iter(qn('w:t')))
+      if not text or text.strip().isdigit():
+        continue
+      for child in list(link):
+        link.addprevious(child)
+      p._p.remove(link)
+      changed.append(text)
+  if changed:
+    doc.save(docx_path)
+  return changed
+
+
 PREPROCESS = {
+    '1891-93': [underline_dates],
+    '1894-95': [underline_dates],
+    '1895-96': [underline_dates],
+    '1896-98': [underline_dates],
     '1898-99': [underline_dates],
+    '1899-02': [underline_dates],
+    '1902-03': [unwrap_hyperlinks, underline_dates],
+    '1903-04': [underline_dates],
 }
 
 

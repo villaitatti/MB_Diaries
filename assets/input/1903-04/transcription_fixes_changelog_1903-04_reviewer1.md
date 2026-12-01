@@ -1,0 +1,272 @@
+# Transcription fix log — 1903-04.docx
+
+Generated: 2026-12-01T10:24:17.310487+00:00
+Fixes definition: `assets/input/1903-04/1903-04_fixes_reviewer1.json`
+
+## Applied (131)
+
+- **r1-001** — spelling
+  - `Glazonnoff symphony` → `Glazunoff symphony`
+- **r1-002** — illegible name resolved by reviewer
+  - `Hodgon, ??? Tarbell` → `Hodgon, Emerson, Tarbell`
+- **r1-003** — punctuation
+  - `“open to the public”. and so` → `“open to the public”, and so`
+- **r1-004** — missing period
+  - `really monstrous If` → `really monstrous. If`
+- **r1-005** — missing period
+  - `took a banana He stepped` → `took a banana. He stepped`
+- **r1-006** — capitalisation
+  - `really great. we saw` → `really great. We saw`
+- **r1-007** — typo
+  - `I ever meet.` → `I ever met.`
+- **r1-008** — Mr./Mrs. swapped
+  - `Mrs. Marquand’s few pictures for their benefit. Mr. Marquand is really delightful.` → `Mr. Marquand’s few pictures for their benefit. Mrs. Marquand is really delightful.`
+- **r1-009** — Mr./Mrs. swapped
+  - `intelligent, Mrs. Marquand [102]` → `intelligent. Mr. Marquand [102]`
+- **r1-010** — editorial [190] was parsed as page marker 190
+  - `Wednesday Dec. 2. [190]3 Somerset Hotel. Boston` → `Wednesday Dec. 2. 03. Somerset Hotel. Boston`
+- **r1-011** — editorial [190] was parsed as page marker 190
+  - `Friday Dec. 4. [190]3. Guernsey Hall` → `Friday Dec. 4. 03. Guernsey Hall`
+- **r1-012** — verse quotes
+  - `The moon is hanging in the Western sky Like a cutting from a large thumbnail` → `“The moon is hanging in the Western sky “Like a cutting from a large thumbnail”`
+- **r1-013** — title quotes
+  - `Kugler entitled The South` → `Kugler entitled “The South”`
+- **r1-014** — verse quotes
+  - `brown fewer! She was never` → `brown fewer! “She was never`
+- **r1-015** p.40 — number the list (reviewer)
+  - `Gentile da Fabriano Madonna.` → `1. Gentile da Fabriano Madonna.`
+- **r1-016** p.40 — number the list (reviewer)
+  - `Neroccio Annunciation.` → `2. Neroccio Annunciation.`
+- **r1-017** p.40 — number the list (reviewer)
+  - `Pollajuolo, Hercules and Deianira` → `3. Pollajuolo, Hercules and Deianira`
+- **r1-018** p.40 — number the list (reviewer)
+  - `P. Lorenzetti: Assunta` → `4. P. Lorenzetti: Assunta`
+- **r1-019** p.40 — number the list (reviewer)
+  - `Simone Martini - St. Martin` → `7. Simone Martini - St. Martin`
+- **r1-020** p.40 — number the list (reviewer)
+  - `Benvenuto [di Giovanni], Madonna` → `8. Benvenuto [di Giovanni], Madonna`
+- **r1-021** p.40 — number the list (reviewer)
+  - `Benvenuto [di Giovanni], Love Bound ` → `9. Benvenuto [di Giovanni], Love Bound `
+- **r1-022** p.40 — number the list (reviewer)
+  - `Girolamo da Cremona. Nativity.` → `10. Girolamo da Cremona. Nativity.`
+- **r1-023** p.40 — number the list (reviewer)
+  - `Ghirlandajo Woman’s Head` → `11. Ghirlandajo Woman’s Head`
+- **r1-024** p.40 — number the list (reviewer)
+  - `Sano, Ad[oration] of Magi` → `12. Sano, Ad[oration] of Magi`
+- **r1-025** p.40 — number the list (reviewer)
+  - `Sano, Coronation` → `13. Sano, Coronation`
+- **r1-026** p.40 — number the list (reviewer)
+  - `Giovanni di Paolo.` → `14. Giovanni di Paolo.`
+- **r1-027** — date-first header, as in the rest of the diary
+  - `Germantown, Sunday March 6. 04` → `Sunday March 6. 04. Germantown`
+- **r1-028** — date-first header, as in the rest of the diary
+  - `Germantown, Monday March 7. 04` → `Monday March 7. 04. Germantown`
+- **r1-029** — date-first header, as in the rest of the diary
+  - `Germantown, Tuesday March 8. 04` → `Tuesday March 8. 04. Germantown`
+- **r1-030** — date-first header, as in the rest of the diary
+  - `Plaza Hotel, New York, Wednesday March 9. 04` → `Wednesday March 9. 04. Plaza Hotel, New York`
+- **r1-031** — date-first header, as in the rest of the diary
+  - `Plaza Hotel, New York, Thursday March 10. 04` → `Thursday March 10. 04. Plaza Hotel, New York`
+- **r1-032** — date-first header, as in the rest of the diary
+  - `Plaza Hotel, New York, Friday March 11. 04` → `Friday March 11. 04. Plaza Hotel, New York`
+- **r1-033** — date-first header, as in the rest of the diary
+  - `Plaza Hotel, New York, Saturday March 12. 04` → `Saturday March 12. 04. Plaza Hotel, New York`
+- **r1-034** — date-first header, as in the rest of the diary
+  - `Plaza Hotel, New York, Sunday March 13. 04` → `Sunday March 13. 04. Plaza Hotel, New York`
+- **r1-035** — date-first header, as in the rest of the diary
+  - `S. S. Kaiser Wilhelm II, North German Lloyd, Monday March 14. 04` → `Monday March 14. 04. S. S. Kaiser Wilhelm II, North German Lloyd`
+- **r1-036** — date-first header, as in the rest of the diary
+  - `44 Grosvenor Road, London, Monday March 21. 04` → `Monday March 21. 04. 44 Grosvenor Road, London`
+- **r1-037** — date-first header, as in the rest of the diary
+  - `I Tatti, Settignano, Monday, April 4. 04` → `Monday, April 4. 04. I Tatti, Settignano`
+- **r1-u01** — underline (reviewer)
+  - `Fenway Court` → `<underline>Fenway Court</underline>`
+- **r1-u02** — underline (reviewer)
+  - `horrors` → `<underline>horrors</underline>`
+- **r1-u03** — italic -> underline
+  - `insisted` → `<underline>insisted</underline>`
+- **r1-u04** — italic -> underline
+  - `wild` → `<underline>wild</underline>`
+- **r1-s001** — italic -> underline
+  - `insisted` → `<clear italic>insisted</clear>`
+- **r1-s002** — italic -> underline
+  - `wild` → `<clear italic>wild</clear>`
+- **r1-s003** — should not be underlined
+  - `Mr.` → `<clear underline>Mr.</clear>`
+- **r1-s004** — should not be underlined
+  - `Bispham` → `<clear underline>Bispham</clear>`
+- **r1-s005** — should not be italic
+  - `The Nation` → `<clear italic>The Nation</clear>`
+- **r1-s006** — header/verse on its own line
+  - `Wednesday Dec. 2. 03. Somerset Hotel. Boston` → `<new paragraph before> Shopped, Bernhard having`
+- **r1-s007** — header/verse on its own line
+  - `Tuesday March 8. 04. Germantown` → `<new paragraph before> Saw oculist`
+- **r1-s008** — header/verse on its own line
+  - `Saturday March 12. 04. Plaza Hotel` → `<new paragraph before> Used up of course`
+- **r1-s009** — header/verse on its own line
+  - `Sunday March 13. 04. Plaza Hotel` → `<new paragraph before> Jacacci came, boring`
+- **r1-s010** — header/verse on its own line
+  - `Monday, April 4. 04. I Tatti` → `<new paragraph before> Was fearfully seasick`
+- **r1-s011** — header/verse on its own line
+  - `“The moon is hanging` → `<new paragraph before> “Like a cutting`
+- **r1-s012** — header/verse on its own line
+  - `Kugler entitled “The South”` → `<new paragraph before> “The South”`
+- **r1-s013** — header/verse on its own line
+  - `“Alas for the South` → `<new paragraph before> “She was never`
+- **r1-s014** — paragraph broken mid-sentence (orig. paragraph 6)
+  - `very beautiful and Turner - Whistler-esque as` → `<join with next paragraph>`
+- **r1-s015** — paragraph broken mid-sentence (orig. paragraph 13)
+  - `dollar bill we must give it to our porter for` → `<join with next paragraph>`
+- **r1-s016** — paragraph broken mid-sentence (orig. paragraph 31)
+  - `noon, and we had a great deal of general talk` → `<join with next paragraph>`
+- **r1-s017** — paragraph broken mid-sentence (orig. paragraph 38)
+  - ` athletic Gibson girl, very simple. We played` → `<join with next paragraph>`
+- **r1-s018** — paragraph broken mid-sentence (orig. paragraph 42)
+  - `s about the “goings-on” of the idle rich here` → `<join with next paragraph>`
+- **r1-s019** — paragraph broken mid-sentence (orig. paragraph 43)
+  - `for a barrel-organ concert.` → `<join with next paragraph>`
+- **r1-s020** — paragraph broken mid-sentence (orig. paragraph 53)
+  - `fened and dazed by the noise and swiftness of` → `<join with next paragraph>`
+- **r1-s021** — paragraph broken mid-sentence (orig. paragraph 58)
+  - `rejoices in an Orchestrelle.` → `<join with next paragraph>`
+- **r1-s022** — paragraph broken mid-sentence (orig. paragraph 65)
+  - `ore, the philosopher. We met a beautiful Mrs.` → `<join with next paragraph>`
+- **r1-s023** — paragraph broken mid-sentence (orig. paragraph 71)
+  - `at remains in my mind as a horror. He went to` → `<join with next paragraph>`
+- **r1-s024** — paragraph broken mid-sentence (orig. paragraph 79)
+  - `Virginia learning the accent. But the play of` → `<join with next paragraph>`
+- **r1-s025** — paragraph broken mid-sentence (orig. paragraph 92)
+  - `m fiction in romancing about herself. But she` → `<join with next paragraph>`
+- **r1-s026** — paragraph broken mid-sentence (orig. paragraph 139)
+  - `ew York at 9.30. Hutchins Hapgood met him and` → `<join with next paragraph>`
+- **r1-s027** — paragraph broken mid-sentence (orig. paragraph 141)
+  - `ibutions authoritatively contradicted.” Prof.` → `<join with next paragraph>`
+- **r1-s028** — paragraph broken mid-sentence (orig. paragraph 142)
+  - `d horrified me, for no matter what out-of-the` → `<join with next paragraph>`
+- **r1-s029** — paragraph broken mid-sentence (orig. paragraph 144)
+  - ` Randall, the photographer, who took me under` → `<join with next paragraph>`
+- **r1-s030** — paragraph broken mid-sentence (orig. paragraph 148)
+  - ` that Lady Lou is in raptures over the review` → `<join with next paragraph>`
+- **r1-s031** — paragraph broken mid-sentence (orig. paragraph 149)
+  - `a new divine incarnation.` → `<join with next paragraph>`
+- **r1-s032** — paragraph broken mid-sentence (orig. paragraph 153)
+  - `e went on to Mrs. Gardner’s at Green Hill. We` → `<join with next paragraph>`
+- **r1-s033** — paragraph broken mid-sentence (orig. paragraph 155)
+  - `he is secretary to the Director of the Museum` → `<join with next paragraph>`
+- **r1-s034** — paragraph broken mid-sentence (orig. paragraph 160)
+  - `rs. Barrett Wendell (out) and Mrs. Perry, who` → `<join with next paragraph>`
+- **r1-s035** — paragraph broken mid-sentence (orig. paragraph 164)
+  - `vilege it was - what wonderful people you are` → `<join with next paragraph>`
+- **r1-s036** — paragraph broken mid-sentence (orig. paragraph 170)
+  - ` copy by the “Maître de Flémalle”. He brought` → `<join with next paragraph>`
+- **r1-s037** — paragraph broken mid-sentence (orig. paragraph 181)
+  - ` Miss Osgood, whom we found simply detestable` → `<join with next paragraph>`
+- **r1-s038** — paragraph broken mid-sentence (orig. paragraph 201)
+  - `, and hurt him too. They are all purchases of` → `<join with next paragraph>`
+- **r1-s039** — paragraph broken mid-sentence (orig. paragraph 206)
+  - `ith Mr. Loeb to Green Hill for lunch, and Mr.` → `<join with next paragraph>`
+- **r1-s040** — paragraph broken mid-sentence (orig. paragraph 208)
+  - `amily dinner at Dorchester, with a clever but` → `<join with next paragraph>`
+- **r1-s041** — paragraph broken mid-sentence (orig. paragraph 223)
+  - ` on Mrs. Willard and Mrs. West, and there met` → `<join with next paragraph>`
+- **r1-s042** — paragraph broken mid-sentence (orig. paragraph 236)
+  - `bridge, I [081] left cards on people who were` → `<join with next paragraph>`
+- **r1-s043** — paragraph broken mid-sentence (orig. paragraph 253)
+  - `Conte Campello called in the evening. Wrote a` → `<join with next paragraph>`
+- **r1-s044** — paragraph broken mid-sentence (orig. paragraph 264)
+  - ` rest of the time. She took us first to a Mr.` → `<join with next paragraph>`
+- **r1-s045** — paragraph broken mid-sentence (orig. paragraph 266)
+  - `tudio and feigned interest in her so horrible` → `<join with next paragraph>`
+- **r1-s046** — paragraph broken mid-sentence (orig. paragraph 271)
+  - `. He is a delightful person to talk with. Mr.` → `<join with next paragraph>`
+- **r1-s047** — paragraph broken mid-sentence (orig. paragraph 275)
+  - `and then went to dine with the Robinsons, who` → `<join with next paragraph>`
+- **r1-s048** — paragraph broken mid-sentence (orig. paragraph 280)
+  - `t Hale’s to a family lunch, the old patriarch` → `<join with next paragraph>`
+- **r1-s049** — paragraph broken mid-sentence (orig. paragraph 314)
+  - `and her doctor have never known what seemed a` → `<join with next paragraph>`
+- **r1-s050** — paragraph broken mid-sentence (orig. paragraph 316)
+  - `hat Tucker Burr told me. He telephoned to the` → `<join with next paragraph>`
+- **r1-s051** — paragraph broken mid-sentence (orig. paragraph 322)
+  - `Decoration is really original.` → `<join with next paragraph>`
+- **r1-s052** — paragraph broken mid-sentence (orig. paragraph 331)
+  - `r called, and then Ned Warren, who remained 2` → `<join with next paragraph>`
+- **r1-s053** — paragraph broken mid-sentence (orig. paragraph 335)
+  - `see me), the Dunnes (Mrs. Abbott too ill) and` → `<join with next paragraph>`
+- **r1-s054** — paragraph broken mid-sentence (orig. paragraph 338)
+  - `better than anyone else’s.` → `<join with next paragraph>`
+- **r1-s055** — paragraph broken mid-sentence (orig. paragraph 339)
+  - `Kenyon Cox and Miss Eisham.` → `<join with next paragraph>`
+- **r1-s056** — paragraph broken mid-sentence (orig. paragraph 349)
+  - `laenzer’s, and then to lunch with La Farge at` → `<join with next paragraph>`
+- **r1-s057** — paragraph broken mid-sentence (orig. paragraph 362)
+  - `nothing whatever to do with its sale.` → `<join with next paragraph>`
+- **r1-s058** — paragraph broken mid-sentence (orig. paragraph 369)
+  - `good, that he is delightful. His brother, Mr.` → `<join with next paragraph>`
+- **r1-s059** — paragraph broken mid-sentence (orig. paragraph 374)
+  - `h. I called on Miss Chanler, and then went to` → `<join with next paragraph>`
+- **r1-s060** — paragraph broken mid-sentence (orig. paragraph 379)
+  - `guests. Remarkable cuisine.` → `<join with next paragraph>`
+- **r1-s061** — paragraph broken mid-sentence (orig. paragraph 380)
+  - `other guest, said that an evening there, when` → `<join with next paragraph>`
+- **r1-s062** — paragraph broken mid-sentence (orig. paragraph 385)
+  - ` Parsifal - a dreary bore - and Bernhard went` → `<join with next paragraph>`
+- **r1-s063** — paragraph broken mid-sentence (orig. paragraph 397)
+  - `pictures in the morning. Then we saw Florence` → `<join with next paragraph>`
+- **r1-s064** — paragraph broken mid-sentence (orig. paragraph 398)
+  - ` a visit to the Metropolitan. There [134] Mr.` → `<join with next paragraph>`
+- **r1-s065** — paragraph broken mid-sentence (orig. paragraph 411)
+  - ` had been going on for two weeks. All Chicago` → `<join with next paragraph>`
+- **r1-s066** — paragraph broken mid-sentence (orig. paragraph 420)
+  - ` Deering at the Club, and then went with Mrs.` → `<join with next paragraph>`
+- **r1-s067** — paragraph broken mid-sentence (orig. paragraph 421)
+  - `ewer (I forget the name of the paper) and Mr.` → `<join with next paragraph>`
+- **r1-s068** — paragraph broken mid-sentence (orig. paragraph 423)
+  - `hile B.B. and Lovett had a smoke and talk. It` → `<join with next paragraph>`
+- **r1-s069** — paragraph broken mid-sentence (orig. paragraph 431)
+  - `h fresh strawberries. It must have cost about` → `<join with next paragraph>`
+- **r1-s070** — paragraph broken mid-sentence (orig. paragraph 435)
+  - `we were having only the dregs!` → `<join with next paragraph>`
+- **r1-s071** — paragraph broken mid-sentence (orig. paragraph 453)
+  - `ned with a Mr. and Mrs. Carlton Sprague, very` → `<join with next paragraph>`
+- **r1-s072** — paragraph broken mid-sentence (orig. paragraph 460)
+  - `), and a dinner given by her at her club. Mr.` → `<join with next paragraph>`
+- **r1-s073** — paragraph broken mid-sentence (orig. paragraph 467)
+  - `I can never forget it!` → `<join with next paragraph>`
+- **r1-s074** — paragraph broken mid-sentence (orig. paragraph 483)
+  - `to Elkins Park, to see Mr. Widener’s pictures` → `<join with next paragraph>`
+- **r1-s075** — paragraph broken mid-sentence (orig. paragraph 495)
+  - `but eyes gave out.` → `<join with next paragraph>`
+- **r1-s076** — paragraph broken mid-sentence (orig. paragraph 506)
+  - `to be enormously successful.` → `<join with next paragraph>`
+- **r1-s077** — paragraph broken mid-sentence (orig. paragraph 508)
+  - `ocial feature”, and heard, as the people were` → `<join with next paragraph>`
+- **r1-s078** — paragraph broken mid-sentence (orig. paragraph 516)
+  - `ardanapalian in its luxury, but it is hideous` → `<join with next paragraph>`
+- **r1-s079** — paragraph broken mid-sentence (orig. paragraph 523)
+  - `pers of the courage and spirit with which the` → `<join with next paragraph>`
+- **r1-s080** — paragraph broken mid-sentence (orig. paragraph 524)
+  - `terrific loss. Wandered disconsolately about,` → `<join with next paragraph>`
+- **r1-s081** — paragraph broken mid-sentence (orig. paragraph 533)
+  - `see Mr. Samuel Ward’s things - Miss Norton of` → `<join with next paragraph>`
+- **r1-s082** — paragraph broken mid-sentence (orig. paragraph 535)
+  - ` Upton, and then met B.B. at Miss Hale’s. Mr.` → `<join with next paragraph>`
+- **r1-s083** — paragraph broken mid-sentence (orig. paragraph 538)
+  - `to see Mr. Waggaman’s collection this morning` → `<join with next paragraph>`
+- **r1-s084** — paragraph broken mid-sentence (orig. paragraph 545)
+  - `called on us - Catholics.` → `<join with next paragraph>`
+- **r1-s085** — paragraph broken mid-sentence (orig. paragraph 550)
+  - `Gérome, Cabanel, Bouguereau!` → `<join with next paragraph>`
+- **r1-s086** — paragraph broken mid-sentence (orig. paragraph 553)
+  - ` went over the Congressional Library with Mr.` → `<join with next paragraph>`
+- **r1-s087** — paragraph broken mid-sentence (orig. paragraph 571)
+  - `ickerson. Then he carried B.B. off to see Dr.` → `<join with next paragraph>`
+- **r1-s088** — paragraph broken mid-sentence (orig. paragraph 578)
+  - `e us a charming reception at her Palace, with` → `<join with next paragraph>`
+- **r1-s089** — paragraph broken mid-sentence (orig. paragraph 587)
+  - `B.B. buyer for the Museum.` → `<join with next paragraph>`
+- **r1-s090** — paragraph broken mid-sentence (orig. paragraph 598)
+  - ` at the house of Mamie and tom Morton, such a` → `<join with next paragraph>`
+
+## Skipped / needs manual review (0)
+

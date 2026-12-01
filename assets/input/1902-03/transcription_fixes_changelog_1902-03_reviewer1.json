@@ -1,0 +1,463 @@
+{
+  "generated_at": "2026-12-01T10:22:28.812352+00:00",
+  "docx": "assets/input/1902-03/1902-03.docx",
+  "fixes_file": "assets/input/1902-03/1902-03_fixes_reviewer1.json",
+  "results": [
+    {
+      "id": "r1-001",
+      "page": null,
+      "note": "date header: double period",
+      "find": "April 19. 1902..",
+      "replace": "April 19. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-002",
+      "page": null,
+      "note": "date header: double period",
+      "find": "June 13. 1902..",
+      "replace": "June 13. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-003",
+      "page": null,
+      "note": "date header: double period",
+      "find": "June 20. 1902..",
+      "replace": "June 20. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-004",
+      "page": null,
+      "note": "date header: double period",
+      "find": "June 21. 1902..",
+      "replace": "June 21. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-005",
+      "page": null,
+      "note": "date header: double period",
+      "find": "June 22. 1902..",
+      "replace": "June 22. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-006",
+      "page": null,
+      "note": "date header: double period",
+      "find": "June 23. 1902..",
+      "replace": "June 23. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-007",
+      "page": null,
+      "note": "date header: double period",
+      "find": "June 24. 1902..",
+      "replace": "June 24. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-008",
+      "page": null,
+      "note": "date header: double period",
+      "find": "June 25. 1902..",
+      "replace": "June 25. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-009",
+      "page": null,
+      "note": "date header: double period",
+      "find": "July 7. 1902..",
+      "replace": "July 7. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-010",
+      "page": null,
+      "note": "date header: double period",
+      "find": "Aug. 2. 1902..",
+      "replace": "Aug. 2. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-011",
+      "page": null,
+      "note": "date header: double period",
+      "find": "October 26. 1902..",
+      "replace": "October 26. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-012",
+      "page": null,
+      "note": "date header: double period",
+      "find": "Oct. 20 [28]. 1902..",
+      "replace": "Oct. 20 [28]. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-013",
+      "page": null,
+      "note": "date header: double period",
+      "find": "Nov. 6. 1902..",
+      "replace": "Nov. 6. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-014",
+      "page": null,
+      "note": "date header: double period",
+      "find": "Nov. 14. 1902..",
+      "replace": "Nov. 14. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-015",
+      "page": null,
+      "note": "date header: double period",
+      "find": "Jan. 1. 1903..",
+      "replace": "Jan. 1. 1903.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-016",
+      "page": null,
+      "note": "date header: stray comma",
+      "find": "May 8. 1902.,",
+      "replace": "May 8. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-017",
+      "page": null,
+      "note": "date header: stray comma",
+      "find": "May 10. 1902.,",
+      "replace": "May 10. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-018",
+      "page": null,
+      "note": "date header: stray comma",
+      "find": "May 12. 1902.,",
+      "replace": "May 12. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-019",
+      "page": null,
+      "note": "date header: stray comma",
+      "find": "May 16. 1902.,",
+      "replace": "May 16. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-020",
+      "page": null,
+      "note": "date header: stray comma",
+      "find": "May 17. 1902.,",
+      "replace": "May 17. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-021",
+      "page": null,
+      "note": "date header: stray comma",
+      "find": "May 18. 1902.,",
+      "replace": "May 18. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-022",
+      "page": null,
+      "note": "date header: stray comma",
+      "find": "May [19] 20. 1902.,",
+      "replace": "May [19] 20. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-023",
+      "page": null,
+      "note": "date header: stray comma",
+      "find": "Tuesday May 20. 1902.,",
+      "replace": "Tuesday May 20. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-024",
+      "page": null,
+      "note": "date header: stray comma",
+      "find": "May 24. 1902.,",
+      "replace": "May 24. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-025",
+      "page": null,
+      "note": "date header: stray comma",
+      "find": "May 26. 1902.,",
+      "replace": "May 26. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-026",
+      "page": null,
+      "note": "date header: stray comma",
+      "find": "June 3. 1902.,",
+      "replace": "June 3. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-027",
+      "page": null,
+      "note": "date header: stray comma",
+      "find": "June 4. 1902.,",
+      "replace": "June 4. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-028",
+      "page": null,
+      "note": "date header: stray comma",
+      "find": "June 6. 1902.,",
+      "replace": "June 6. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-029",
+      "page": null,
+      "note": "weekday/date mismatch (Friday was 23 May) + stray comma",
+      "find": "Friday May 22. 1902.,",
+      "replace": "Friday May 22 [23]. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-030",
+      "page": null,
+      "note": "weekday/date mismatch (Monday was 4 Aug) + double period",
+      "find": "Monday, Aug. 5. 1902..",
+      "replace": "Monday, Aug. 5 [4]. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-031",
+      "page": null,
+      "note": "weekday/date mismatch (Tuesday was 15 Sept)",
+      "find": "Tuesday Sept. 14. 1903.",
+      "replace": "Tuesday Sept. 14 [15]. 1903.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-032",
+      "page": null,
+      "note": "wrong page marker + stray comma",
+      "find": "[p025] Friday May 9. 1902.,",
+      "replace": "[p035] Friday May 9. 1902.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-033",
+      "page": null,
+      "note": "wrong page marker",
+      "find": "pert young [p084] beauty",
+      "replace": "pert young [p092] beauty",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-034",
+      "page": null,
+      "note": "duplicate [p229]: protect the inline one",
+      "find": "most [p229] cordial",
+      "replace": "most [p229x] cordial",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-035",
+      "page": null,
+      "note": "duplicate [p229]: standalone marker is p. 228",
+      "find": "[p229]",
+      "replace": "[p228]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-036",
+      "page": null,
+      "note": "duplicate [p229]: restore the inline one",
+      "find": "[p229x]",
+      "replace": "[p229]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-037",
+      "page": null,
+      "note": "index page marker",
+      "find": "[p093. b] [an index to the diary of 1902-1903]",
+      "replace": "[93b Index]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-038",
+      "page": 62,
+      "note": "poem introduction",
+      "find": "‘To her husband’, runs",
+      "replace": "‘To her husband’, runs:",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-039",
+      "page": 62,
+      "note": "poem quotes",
+      "find": "You cannot expect him to kiss and be kind",
+      "replace": "“You cannot expect him to kiss and be kind",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-040",
+      "page": 62,
+      "note": "poem quotes",
+      "find": "When the state of the pig-trade engrosses his mind. [p063]",
+      "replace": "“When the state of the pig-trade engrosses his mind.” [p063]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-041",
+      "page": 185,
+      "note": "garbage after date header + double space",
+      "find": "Sunday, March  29. 1903. Pamina24!",
+      "replace": "Sunday, March 29. 1903.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-042",
+      "page": 133,
+      "note": "missing date header (Saturday 10 Jan 1903)",
+      "find": "I Tatti Took the girls",
+      "replace": "Saturday, Jan. 10. 1903. Took the girls",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-043",
+      "page": null,
+      "note": "typo / missing period / capitalisation",
+      "find": "air id doing",
+      "replace": "air is doing",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-044",
+      "page": null,
+      "note": "typo / missing period / capitalisation",
+      "find": "Ten Bernhard and I",
+      "replace": "Then Bernhard and I",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-045",
+      "page": null,
+      "note": "typo / missing period / capitalisation",
+      "find": "to Bernhard. he advised",
+      "replace": "to Bernhard. He advised",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-046",
+      "page": null,
+      "note": "typo / missing period / capitalisation",
+      "find": "if then. he says",
+      "replace": "if then. He says",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-047",
+      "page": null,
+      "note": "typo / missing period / capitalisation",
+      "find": "Miss Anna Head. we found",
+      "replace": "Miss Anna Head. We found",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-048",
+      "page": null,
+      "note": "typo / missing period / capitalisation",
+      "find": "to the Uffizi They were",
+      "replace": "to the Uffizi. They were",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-049",
+      "page": null,
+      "note": "typo / missing period / capitalisation",
+      "find": "at the Bargello The girls",
+      "replace": "at the Bargello. The girls",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-050",
+      "page": null,
+      "note": "typo / missing period / capitalisation",
+      "find": "other things He needs",
+      "replace": "other things. He needs",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-051",
+      "page": null,
+      "note": "typo / missing period / capitalisation",
+      "find": "on ’tic’ The result",
+      "replace": "on ’tic’. The result",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s01",
+      "page": 26,
+      "note": "paragraph broken mid-sentence",
+      "find": "One day we drove to Cetinale,",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s02",
+      "page": 145,
+      "note": "paragraph broken mid-sentence",
+      "find": "They slept late. Calderoni came to lunch.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s03",
+      "page": 159,
+      "note": "paragraph broken mid-sentence",
+      "find": "confessed to the sensation (not belief) that they were",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s04",
+      "page": 181,
+      "note": "paragraph broken mid-sentence",
+      "find": "two daughters of Senator Jones, and a Mrs.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s05",
+      "page": 185,
+      "note": "stray fragment",
+      "find": "Pa",
+      "replace": "<paragraph removed>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s06",
+      "page": 133,
+      "note": "date header on its own line",
+      "find": "Saturday, Jan. 10. 1903. Took the girls",
+      "replace": "<new paragraph before> Took the girls",
+      "status": "APPLIED"
+    }
+  ]
+}
