@@ -1,0 +1,51 @@
+[
+  {
+    "id": "r1-u01",
+    "page": 42,
+    "note": "underline (reviewer)",
+    "context": "founding a paper",
+    "target": "paper"
+  },
+  {
+    "id": "r1-u02",
+    "page": 43,
+    "note": "underline (reviewer)",
+    "context": "would let us have the Gamberaia",
+    "target": "us"
+  },
+  {
+    "id": "r1-u03",
+    "page": 52,
+    "note": "underline (reviewer)",
+    "context": "Pour!!",
+    "target": "Pour!!"
+  },
+  {
+    "id": "r1-u04",
+    "page": 53,
+    "note": "underline (reviewer)",
+    "context": "Very warm. Misty",
+    "target": "Very"
+  },
+  {
+    "id": "r1-u05",
+    "page": 71,
+    "note": "underline (reviewer)",
+    "context": "Kelly is wild with her",
+    "target": "with"
+  },
+  {
+    "id": "r1-u06",
+    "page": 80,
+    "note": "underline (reviewer)",
+    "context": "“Lucille” was too awful",
+    "target": "too"
+  },
+  {
+    "id": "r1-u07",
+    "page": 99,
+    "note": "underline (reviewer)",
+    "context": "motoring to *Kaltenberg",
+    "target": "Kaltenberg"
+  }
+]

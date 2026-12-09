@@ -1,0 +1,205 @@
+[
+  {
+    "id": "r1-001",
+    "page": 41,
+    "note": "place name missing after the date",
+    "find": "Thursday, January 18, 1906",
+    "replace": "Thursday, January 18, 1906 Paris"
+  },
+  {
+    "id": "r1-002",
+    "page": 42,
+    "note": "capitalise title",
+    "find": "aesthetics of music",
+    "replace": "Aesthetics of Music"
+  },
+  {
+    "id": "r1-003",
+    "page": 47,
+    "note": "blank filled by reviewer",
+    "find": "(___cery)",
+    "replace": "(Chancery)"
+  },
+  {
+    "id": "r1-004",
+    "page": 60,
+    "note": "blank filled by reviewer",
+    "find": "ear is___ing",
+    "replace": "ear is running"
+  },
+  {
+    "id": "r1-005",
+    "page": 66,
+    "note": "double period",
+    "find": "J..A. Smith",
+    "replace": "J.A. Smith"
+  },
+  {
+    "id": "r1-006",
+    "page": 67,
+    "note": "spelling",
+    "find": "Rembelinkski",
+    "replace": "Rembelinski"
+  },
+  {
+    "id": "r1-007",
+    "page": 69,
+    "note": "spelling",
+    "find": "Rembelenski",
+    "replace": "Rembelinski"
+  },
+  {
+    "id": "r1-008",
+    "page": 69,
+    "note": "stray comma",
+    "find": "little teaching),.",
+    "replace": "little teaching)."
+  },
+  {
+    "id": "r1-009",
+    "page": 77,
+    "note": "typo",
+    "find": "from 3-71",
+    "replace": "from 3-7!"
+  },
+  {
+    "id": "r1-010",
+    "page": 79,
+    "note": "name resolved by reviewer (was an uncertain, underlined reading)",
+    "find": "Jephsen-Ninys",
+    "replace": "Jephsen-Norreys"
+  },
+  {
+    "id": "r1-011",
+    "page": 82,
+    "note": "place name",
+    "find": "Saw Beltana",
+    "replace": "Saw Bettona"
+  },
+  {
+    "id": "r1-012",
+    "page": 83,
+    "note": "place name",
+    "find": "Motoring in Albruzzi",
+    "replace": "Motoring in Abruzzi"
+  },
+  {
+    "id": "r1-013",
+    "page": 86,
+    "note": "missing spaces",
+    "find": "withPlacciandAlbertHenraux",
+    "replace": "with Placci and Albert Henraux"
+  },
+  {
+    "id": "r1-014",
+    "page": 84,
+    "note": "typo",
+    "find": "Santa Clavina hid the keys",
+    "replace": "Santa Clavina had the keys"
+  },
+  {
+    "id": "r1-015",
+    "page": 87,
+    "note": "capitalisation",
+    "find": "Piazza and aqueduct",
+    "replace": "Piazza and Aqueduct"
+  },
+  {
+    "id": "r1-016",
+    "page": 92,
+    "note": "spelling",
+    "find": "Rachell Perry",
+    "replace": "Rachel Perry"
+  },
+  {
+    "id": "r1-017",
+    "page": 94,
+    "note": "name",
+    "find": "Mother, Neigh, Dr.",
+    "replace": "Mother, Neith, Dr."
+  },
+  {
+    "id": "r1-018",
+    "page": 95,
+    "note": "missing comma",
+    "find": "Mr. Sawyer Ned Warren",
+    "replace": "Mr. Sawyer, Ned Warren"
+  },
+  {
+    "id": "r1-019",
+    "page": 97,
+    "note": "typo",
+    "find": "He came too to see he impression",
+    "replace": "He came too to see the impression"
+  },
+  {
+    "id": "r1-020",
+    "page": 106,
+    "note": "word split",
+    "find": "at Beechentote",
+    "replace": "at Beechen tote"
+  },
+  {
+    "id": "r1-021",
+    "page": 115,
+    "note": "word split (same as p. 106)",
+    "find": "in Beechentote",
+    "replace": "in Beechen tote"
+  },
+  {
+    "id": "r1-022",
+    "page": 108,
+    "note": "stray letter",
+    "find": "JHoughton called",
+    "replace": "Houghton called"
+  },
+  {
+    "id": "r1-023",
+    "page": 108,
+    "note": "missing space",
+    "find": "Went totown",
+    "replace": "Went to town"
+  },
+  {
+    "id": "r1-024",
+    "page": 108,
+    "note": "blank filled by reviewer",
+    "find": "new ____ operation",
+    "replace": "new mastoid operation"
+  },
+  {
+    "id": "r1-025",
+    "page": 109,
+    "note": "stray period",
+    "find": "Fr. Brown.,",
+    "replace": "Fr. Brown,"
+  },
+  {
+    "id": "r1-026",
+    "page": 119,
+    "note": "name",
+    "find": "Stefano da Sevios",
+    "replace": "Stefano da Zevios"
+  },
+  {
+    "id": "r1-027",
+    "page": 134,
+    "note": "blank filled by reviewer",
+    "find": "in __ ___ Park Lane",
+    "replace": "in their gorgeous Park Lane"
+  },
+  {
+    "id": "r1-028",
+    "page": 143,
+    "note": "blank filled by reviewer",
+    "find": "Edst____ and Sterne",
+    "replace": "Edström and Sterne"
+  },
+  {
+    "id": "r1-029",
+    "page": 141,
+    "note": "place name missing at the start of the page",
+    "find": "Thursday, Dec. 6, 1906",
+    "replace": "Thursday, Dec. 6, 1906 London"
+  }
+]

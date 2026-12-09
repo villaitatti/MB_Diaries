@@ -88,12 +88,12 @@ def _apply_replacement_in_paragraph(paragraph, match_start, match_end, replaceme
   return True
 
 
-def _split_run_around(run, target):
+def _split_run_around(run, target, start=0):
   """Split `run` into before/target/after runs, all three keeping the original
   run's formatting, and return the middle run (the caller then restyles it).
   Returns None if `target` isn't in run.text."""
   text = run.text
-  idx = text.find(target)
+  idx = text.find(target, start)
   if idx == -1:
     return None
   before, after = text[:idx], text[idx + len(target):]
@@ -126,11 +126,11 @@ def _split_run_around(run, target):
   return mid_run
 
 
-def _apply_underline_in_run(run, target):
+def _apply_underline_in_run(run, target, start=0):
   """Split `run` so that the `target` substring (which must be a substring of
   run.text) becomes its own run with underline=True, preserving the rest of
   the run's formatting on the surrounding text."""
-  mid_run = _split_run_around(run, target)
+  mid_run = _split_run_around(run, target, start)
   if mid_run is None:
     return False
   mid_run.underline = True
@@ -162,7 +162,8 @@ def apply_underline_fixes(document, fixes):
       })
       continue
 
-    ok = _apply_underline_in_run(matches[0], target)
+    # Prefer the occurrence inside `context` when the run holds the whole context.
+    ok = _apply_underline_in_run(matches[0], target, max(0, matches[0].text.find(context)))
     results.append({
         "id": fid, "page": page, "note": note, "find": target,
         "replace": f"<underline>{target}</underline>",
@@ -339,6 +340,9 @@ def apply_structure_fixes(document, fixes):
     join_next        {anchor}          -- the paragraph containing `anchor` (once
                                          in the document) absorbs the next
                                          non-empty paragraph; the break is removed.
+    move_below_next  {text, below}     -- the paragraph just before the one
+                                         containing `below` (once in the document)
+                                         must equal `text`; it is moved after it.
     split_before     {anchor, at}      -- split the paragraph containing `anchor`
                                          so `at` (once in it) starts a new one.
     delete_paragraph {text}            -- remove the paragraph whose whole
@@ -384,6 +388,26 @@ def apply_structure_fixes(document, fixes):
       else:
         ok = _split_paragraph_before(paragraph, at)
         result["status"] = "APPLIED" if ok else "FAILED_TO_APPLY"
+
+    elif op == "move_below_next":
+      text, below = fix["text"], fix["below"]
+      result["find"] = text
+      result["replace"] = f"<moved below> {below}"
+      target, count = _find_unique_paragraph(
+          document, lambda p: below in _paragraph_full_text(p))
+      if target is None:
+        result["status"] = "NOT_FOUND" if not count else "AMBIGUOUS"
+        result["occurrences"] = count
+      else:
+        body = list(_iter_paragraphs(document))
+        pos = next(i for i, p in enumerate(body) if p._p is target._p)
+        mover = next((p for p in reversed(body[:pos])
+                      if _paragraph_full_text(p).strip()), None)
+        if mover is None or _paragraph_full_text(mover).strip() != text:
+          result["status"] = "NOT_FOUND"
+        else:
+          target._p.addnext(mover._p)
+          result["status"] = "APPLIED"
 
     elif op == "delete_paragraph":
       text = fix["text"]

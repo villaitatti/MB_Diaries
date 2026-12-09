@@ -1,0 +1,385 @@
+[
+  {
+    "id": "r1-s001",
+    "page": 46,
+    "note": "not bold",
+    "op": "clear_format",
+    "context": "Don Guido, Mr. Scott",
+    "target": "Mr. Scott, Mr. Keyne",
+    "remove": [
+      "bold"
+    ]
+  },
+  {
+    "id": "r1-s002",
+    "page": 53,
+    "note": "not underlined",
+    "op": "clear_format",
+    "context": "Feliciangeli (Boccatis",
+    "target": "Boccatis",
+    "remove": [
+      "underline"
+    ]
+  },
+  {
+    "id": "r1-s003",
+    "page": 76,
+    "note": "not underlined",
+    "op": "clear_format",
+    "context": "The guardaroba took fire",
+    "target": "guardaroba.",
+    "remove": [
+      "underline"
+    ]
+  },
+  {
+    "id": "r1-s004",
+    "page": 50,
+    "note": "not underlined in the manuscript (reviewer note on p. 51)",
+    "op": "clear_format",
+    "context": "not to compare to such",
+    "target": "compare",
+    "remove": [
+      "underline"
+    ]
+  },
+  {
+    "id": "r1-s005",
+    "page": 40,
+    "note": "paragraph broken mid-entry",
+    "op": "join_next",
+    "anchor": "Crossed to Paris. "
+  },
+  {
+    "id": "r1-s006",
+    "page": 49,
+    "note": "paragraph broken mid-entry",
+    "op": "join_next",
+    "anchor": "Bramantino. French lesson 2."
+  },
+  {
+    "id": "r1-s007",
+    "page": 75,
+    "note": "paragraph broken mid-entry",
+    "op": "join_next",
+    "anchor": "on the Kenworthy Browns."
+  },
+  {
+    "id": "r1-s008",
+    "page": 77,
+    "note": "paragraph broken mid-entry",
+    "op": "join_next",
+    "anchor": "Sat under trees till midnight."
+  },
+  {
+    "id": "r1-s009",
+    "page": 96,
+    "note": "paragraph broken mid-entry",
+    "op": "join_next",
+    "anchor": "I feeling ill and resting."
+  },
+  {
+    "id": "r1-s010",
+    "page": 57,
+    "note": "new line (reviewer)",
+    "op": "split_before",
+    "anchor": "awfully nice. Mr. Hind of the British",
+    "at": "Mr. Hind of the British"
+  },
+  {
+    "id": "r1-s011",
+    "page": 41,
+    "note": "place name on its own line",
+    "op": "split_before",
+    "anchor": "January 18, 1906 Paris",
+    "at": "Paris"
+  },
+  {
+    "id": "r1-s012",
+    "page": 63,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Motoring",
+    "below": "[064]"
+  },
+  {
+    "id": "r1-s013",
+    "page": 81,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Motoring in Umbria",
+    "below": "[082]"
+  },
+  {
+    "id": "r1-s014",
+    "page": 82,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Motoring [in] Umbria, Piceno, Abruzzi",
+    "below": "[083]"
+  },
+  {
+    "id": "r1-s015",
+    "page": 83,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Motoring in Abruzzi with Placci and A. Henraux",
+    "below": "[084]"
+  },
+  {
+    "id": "r1-s016",
+    "page": 86,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Motoring in Abruzzi with Placci and Albert Henraux",
+    "below": "[087]"
+  },
+  {
+    "id": "r1-s017",
+    "page": 92,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Venice",
+    "below": "[093]"
+  },
+  {
+    "id": "r1-s018",
+    "page": 93,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Semmering",
+    "below": "[094]"
+  },
+  {
+    "id": "r1-s019",
+    "page": 94,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Semmering - Vienna",
+    "below": "[095]"
+  },
+  {
+    "id": "r1-s020",
+    "page": 95,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Vienna",
+    "below": "[096]"
+  },
+  {
+    "id": "r1-s021",
+    "page": 96,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Vienna and Cracow",
+    "below": "[097]"
+  },
+  {
+    "id": "r1-s022",
+    "page": 97,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Cracow, Vienna, Budapest",
+    "below": "[098]"
+  },
+  {
+    "id": "r1-s023",
+    "page": 98,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Vienna, Lautschin",
+    "below": "[099]"
+  },
+  {
+    "id": "r1-s024",
+    "page": 99,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Lautschin - Dresden",
+    "below": "[100]"
+  },
+  {
+    "id": "r1-s025",
+    "page": 100,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Berlin",
+    "below": "[101]"
+  },
+  {
+    "id": "r1-s026",
+    "page": 101,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Berlin - Hanover",
+    "below": "[102]"
+  },
+  {
+    "id": "r1-s027",
+    "page": 110,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Fernhurst",
+    "below": "[111]"
+  },
+  {
+    "id": "r1-s028",
+    "page": 125,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "London",
+    "below": "[126]"
+  },
+  {
+    "id": "r1-s029",
+    "page": 127,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "London",
+    "below": "[128]"
+  },
+  {
+    "id": "r1-s030",
+    "page": 128,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "London",
+    "below": "[129]"
+  },
+  {
+    "id": "r1-s031",
+    "page": 129,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "London Madrid Oxford",
+    "below": "[130]"
+  },
+  {
+    "id": "r1-s032",
+    "page": 130,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "London",
+    "below": "[131]"
+  },
+  {
+    "id": "r1-s033",
+    "page": 132,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "London",
+    "below": "[133]"
+  },
+  {
+    "id": "r1-s034",
+    "page": 133,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "20 Morpeth Mansions, London",
+    "below": "[134]"
+  },
+  {
+    "id": "r1-s035",
+    "page": 134,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "London - Oxford",
+    "below": "[135]"
+  },
+  {
+    "id": "r1-s036",
+    "page": 135,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "London",
+    "below": "[136]"
+  },
+  {
+    "id": "r1-s037",
+    "page": 136,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Oxford - London",
+    "below": "[137]"
+  },
+  {
+    "id": "r1-s038",
+    "page": 137,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "36 Kensington Square, London",
+    "below": "[138]"
+  },
+  {
+    "id": "r1-s039",
+    "page": 138,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Ascot - Cambridge - London",
+    "below": "[139]"
+  },
+  {
+    "id": "r1-s040",
+    "page": 139,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "London",
+    "below": "[140]"
+  },
+  {
+    "id": "r1-s041",
+    "page": 141,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "London - Paris",
+    "below": "[142]"
+  },
+  {
+    "id": "r1-s042",
+    "page": 142,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Paris - Florence",
+    "below": "[143]"
+  },
+  {
+    "id": "r1-s043",
+    "page": 143,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Florence",
+    "below": "[144]"
+  },
+  {
+    "id": "r1-s044",
+    "page": 144,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Florence",
+    "below": "[145]"
+  },
+  {
+    "id": "r1-s045",
+    "page": 145,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Florence",
+    "below": "[146]"
+  },
+  {
+    "id": "r1-s046",
+    "page": 146,
+    "note": "place name belongs to the top of the next page",
+    "op": "move_below_next",
+    "text": "Florence",
+    "below": "[147]"
+  },
+  {
+    "id": "r1-s047",
+    "page": 141,
+    "note": "place name on its own line",
+    "op": "split_before",
+    "anchor": "Dec. 6, 1906 London",
+    "at": "London"
+  }
+]

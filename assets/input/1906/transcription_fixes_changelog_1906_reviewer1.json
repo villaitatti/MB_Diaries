@@ -1,0 +1,671 @@
+{
+  "generated_at": "2026-12-09T10:07:51.087713+00:00",
+  "docx": "assets/input/1906/1906.docx",
+  "fixes_file": "assets/input/1906/1906_fixes_reviewer1.json",
+  "results": [
+    {
+      "id": "r1-001",
+      "page": 41,
+      "note": "place name missing after the date",
+      "find": "Thursday, January 18, 1906",
+      "replace": "Thursday, January 18, 1906 Paris",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-002",
+      "page": 42,
+      "note": "capitalise title",
+      "find": "aesthetics of music",
+      "replace": "Aesthetics of Music",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-003",
+      "page": 47,
+      "note": "blank filled by reviewer",
+      "find": "(___cery)",
+      "replace": "(Chancery)",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-004",
+      "page": 60,
+      "note": "blank filled by reviewer",
+      "find": "ear is___ing",
+      "replace": "ear is running",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-005",
+      "page": 66,
+      "note": "double period",
+      "find": "J..A. Smith",
+      "replace": "J.A. Smith",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-006",
+      "page": 67,
+      "note": "spelling",
+      "find": "Rembelinkski",
+      "replace": "Rembelinski",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-007",
+      "page": 69,
+      "note": "spelling",
+      "find": "Rembelenski",
+      "replace": "Rembelinski",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-008",
+      "page": 69,
+      "note": "stray comma",
+      "find": "little teaching),.",
+      "replace": "little teaching).",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-009",
+      "page": 77,
+      "note": "typo",
+      "find": "from 3-71",
+      "replace": "from 3-7!",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-010",
+      "page": 79,
+      "note": "name resolved by reviewer (was an uncertain, underlined reading)",
+      "find": "Jephsen-Ninys",
+      "replace": "Jephsen-Norreys",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-011",
+      "page": 82,
+      "note": "place name",
+      "find": "Saw Beltana",
+      "replace": "Saw Bettona",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-012",
+      "page": 83,
+      "note": "place name",
+      "find": "Motoring in Albruzzi",
+      "replace": "Motoring in Abruzzi",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-013",
+      "page": 86,
+      "note": "missing spaces",
+      "find": "withPlacciandAlbertHenraux",
+      "replace": "with Placci and Albert Henraux",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-014",
+      "page": 84,
+      "note": "typo",
+      "find": "Santa Clavina hid the keys",
+      "replace": "Santa Clavina had the keys",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-015",
+      "page": 87,
+      "note": "capitalisation",
+      "find": "Piazza and aqueduct",
+      "replace": "Piazza and Aqueduct",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-016",
+      "page": 92,
+      "note": "spelling",
+      "find": "Rachell Perry",
+      "replace": "Rachel Perry",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-017",
+      "page": 94,
+      "note": "name",
+      "find": "Mother, Neigh, Dr.",
+      "replace": "Mother, Neith, Dr.",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-018",
+      "page": 95,
+      "note": "missing comma",
+      "find": "Mr. Sawyer Ned Warren",
+      "replace": "Mr. Sawyer, Ned Warren",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-019",
+      "page": 97,
+      "note": "typo",
+      "find": "He came too to see he impression",
+      "replace": "He came too to see the impression",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-020",
+      "page": 106,
+      "note": "word split",
+      "find": "at Beechentote",
+      "replace": "at Beechen tote",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-021",
+      "page": 115,
+      "note": "word split (same as p. 106)",
+      "find": "in Beechentote",
+      "replace": "in Beechen tote",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-022",
+      "page": 108,
+      "note": "stray letter",
+      "find": "JHoughton called",
+      "replace": "Houghton called",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-023",
+      "page": 108,
+      "note": "missing space",
+      "find": "Went totown",
+      "replace": "Went to town",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-024",
+      "page": 108,
+      "note": "blank filled by reviewer",
+      "find": "new ____ operation",
+      "replace": "new mastoid operation",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-025",
+      "page": 109,
+      "note": "stray period",
+      "find": "Fr. Brown.,",
+      "replace": "Fr. Brown,",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-026",
+      "page": 119,
+      "note": "name",
+      "find": "Stefano da Sevios",
+      "replace": "Stefano da Zevios",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-027",
+      "page": 134,
+      "note": "blank filled by reviewer",
+      "find": "in __ ___ Park Lane",
+      "replace": "in their gorgeous Park Lane",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-028",
+      "page": 143,
+      "note": "blank filled by reviewer",
+      "find": "Edst____ and Sterne",
+      "replace": "Edström and Sterne",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-029",
+      "page": 141,
+      "note": "place name missing at the start of the page",
+      "find": "Thursday, Dec. 6, 1906",
+      "replace": "Thursday, Dec. 6, 1906 London",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-u01",
+      "page": 42,
+      "note": "underline (reviewer)",
+      "find": "paper",
+      "replace": "<underline>paper</underline>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-u02",
+      "page": 43,
+      "note": "underline (reviewer)",
+      "find": "us",
+      "replace": "<underline>us</underline>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-u03",
+      "page": 52,
+      "note": "underline (reviewer)",
+      "find": "Pour!!",
+      "replace": "<underline>Pour!!</underline>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-u04",
+      "page": 53,
+      "note": "underline (reviewer)",
+      "find": "Very",
+      "replace": "<underline>Very</underline>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-u05",
+      "page": 71,
+      "note": "underline (reviewer)",
+      "find": "with",
+      "replace": "<underline>with</underline>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-u06",
+      "page": 80,
+      "note": "underline (reviewer)",
+      "find": "too",
+      "replace": "<underline>too</underline>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-u07",
+      "page": 99,
+      "note": "underline (reviewer)",
+      "find": "Kaltenberg",
+      "replace": "<underline>Kaltenberg</underline>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s001",
+      "page": 46,
+      "note": "not bold",
+      "find": "Mr. Scott, Mr. Keyne",
+      "replace": "<clear bold>Mr. Scott, Mr. Keyne</clear>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s002",
+      "page": 53,
+      "note": "not underlined",
+      "find": "Boccatis",
+      "replace": "<clear underline>Boccatis</clear>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s003",
+      "page": 76,
+      "note": "not underlined",
+      "find": "guardaroba.",
+      "replace": "<clear underline>guardaroba.</clear>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s004",
+      "page": 50,
+      "note": "not underlined in the manuscript (reviewer note on p. 51)",
+      "find": "compare",
+      "replace": "<clear underline>compare</clear>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s005",
+      "page": 40,
+      "note": "paragraph broken mid-entry",
+      "find": "Crossed to Paris. ",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s006",
+      "page": 49,
+      "note": "paragraph broken mid-entry",
+      "find": "Bramantino. French lesson 2.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s007",
+      "page": 75,
+      "note": "paragraph broken mid-entry",
+      "find": "on the Kenworthy Browns.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s008",
+      "page": 77,
+      "note": "paragraph broken mid-entry",
+      "find": "Sat under trees till midnight.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s009",
+      "page": 96,
+      "note": "paragraph broken mid-entry",
+      "find": "I feeling ill and resting.",
+      "replace": "<join with next paragraph>",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s010",
+      "page": 57,
+      "note": "new line (reviewer)",
+      "find": "awfully nice. Mr. Hind of the British",
+      "replace": "<new paragraph before> Mr. Hind of the British",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s011",
+      "page": 41,
+      "note": "place name on its own line",
+      "find": "January 18, 1906 Paris",
+      "replace": "<new paragraph before> Paris",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s012",
+      "page": 63,
+      "note": "place name belongs to the top of the next page",
+      "find": "Motoring",
+      "replace": "<moved below> [064]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s013",
+      "page": 81,
+      "note": "place name belongs to the top of the next page",
+      "find": "Motoring in Umbria",
+      "replace": "<moved below> [082]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s014",
+      "page": 82,
+      "note": "place name belongs to the top of the next page",
+      "find": "Motoring [in] Umbria, Piceno, Abruzzi",
+      "replace": "<moved below> [083]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s015",
+      "page": 83,
+      "note": "place name belongs to the top of the next page",
+      "find": "Motoring in Abruzzi with Placci and A. Henraux",
+      "replace": "<moved below> [084]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s016",
+      "page": 86,
+      "note": "place name belongs to the top of the next page",
+      "find": "Motoring in Abruzzi with Placci and Albert Henraux",
+      "replace": "<moved below> [087]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s017",
+      "page": 92,
+      "note": "place name belongs to the top of the next page",
+      "find": "Venice",
+      "replace": "<moved below> [093]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s018",
+      "page": 93,
+      "note": "place name belongs to the top of the next page",
+      "find": "Semmering",
+      "replace": "<moved below> [094]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s019",
+      "page": 94,
+      "note": "place name belongs to the top of the next page",
+      "find": "Semmering - Vienna",
+      "replace": "<moved below> [095]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s020",
+      "page": 95,
+      "note": "place name belongs to the top of the next page",
+      "find": "Vienna",
+      "replace": "<moved below> [096]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s021",
+      "page": 96,
+      "note": "place name belongs to the top of the next page",
+      "find": "Vienna and Cracow",
+      "replace": "<moved below> [097]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s022",
+      "page": 97,
+      "note": "place name belongs to the top of the next page",
+      "find": "Cracow, Vienna, Budapest",
+      "replace": "<moved below> [098]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s023",
+      "page": 98,
+      "note": "place name belongs to the top of the next page",
+      "find": "Vienna, Lautschin",
+      "replace": "<moved below> [099]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s024",
+      "page": 99,
+      "note": "place name belongs to the top of the next page",
+      "find": "Lautschin - Dresden",
+      "replace": "<moved below> [100]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s025",
+      "page": 100,
+      "note": "place name belongs to the top of the next page",
+      "find": "Berlin",
+      "replace": "<moved below> [101]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s026",
+      "page": 101,
+      "note": "place name belongs to the top of the next page",
+      "find": "Berlin - Hanover",
+      "replace": "<moved below> [102]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s027",
+      "page": 110,
+      "note": "place name belongs to the top of the next page",
+      "find": "Fernhurst",
+      "replace": "<moved below> [111]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s028",
+      "page": 125,
+      "note": "place name belongs to the top of the next page",
+      "find": "London",
+      "replace": "<moved below> [126]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s029",
+      "page": 127,
+      "note": "place name belongs to the top of the next page",
+      "find": "London",
+      "replace": "<moved below> [128]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s030",
+      "page": 128,
+      "note": "place name belongs to the top of the next page",
+      "find": "London",
+      "replace": "<moved below> [129]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s031",
+      "page": 129,
+      "note": "place name belongs to the top of the next page",
+      "find": "London Madrid Oxford",
+      "replace": "<moved below> [130]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s032",
+      "page": 130,
+      "note": "place name belongs to the top of the next page",
+      "find": "London",
+      "replace": "<moved below> [131]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s033",
+      "page": 132,
+      "note": "place name belongs to the top of the next page",
+      "find": "London",
+      "replace": "<moved below> [133]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s034",
+      "page": 133,
+      "note": "place name belongs to the top of the next page",
+      "find": "20 Morpeth Mansions, London",
+      "replace": "<moved below> [134]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s035",
+      "page": 134,
+      "note": "place name belongs to the top of the next page",
+      "find": "London - Oxford",
+      "replace": "<moved below> [135]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s036",
+      "page": 135,
+      "note": "place name belongs to the top of the next page",
+      "find": "London",
+      "replace": "<moved below> [136]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s037",
+      "page": 136,
+      "note": "place name belongs to the top of the next page",
+      "find": "Oxford - London",
+      "replace": "<moved below> [137]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s038",
+      "page": 137,
+      "note": "place name belongs to the top of the next page",
+      "find": "36 Kensington Square, London",
+      "replace": "<moved below> [138]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s039",
+      "page": 138,
+      "note": "place name belongs to the top of the next page",
+      "find": "Ascot - Cambridge - London",
+      "replace": "<moved below> [139]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s040",
+      "page": 139,
+      "note": "place name belongs to the top of the next page",
+      "find": "London",
+      "replace": "<moved below> [140]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s041",
+      "page": 141,
+      "note": "place name belongs to the top of the next page",
+      "find": "London - Paris",
+      "replace": "<moved below> [142]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s042",
+      "page": 142,
+      "note": "place name belongs to the top of the next page",
+      "find": "Paris - Florence",
+      "replace": "<moved below> [143]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s043",
+      "page": 143,
+      "note": "place name belongs to the top of the next page",
+      "find": "Florence",
+      "replace": "<moved below> [144]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s044",
+      "page": 144,
+      "note": "place name belongs to the top of the next page",
+      "find": "Florence",
+      "replace": "<moved below> [145]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s045",
+      "page": 145,
+      "note": "place name belongs to the top of the next page",
+      "find": "Florence",
+      "replace": "<moved below> [146]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s046",
+      "page": 146,
+      "note": "place name belongs to the top of the next page",
+      "find": "Florence",
+      "replace": "<moved below> [147]",
+      "status": "APPLIED"
+    },
+    {
+      "id": "r1-s047",
+      "page": 141,
+      "note": "place name on its own line",
+      "find": "Dec. 6, 1906 London",
+      "replace": "<new paragraph before> London",
+      "status": "APPLIED"
+    }
+  ]
+}

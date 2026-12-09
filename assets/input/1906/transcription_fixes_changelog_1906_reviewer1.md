@@ -1,0 +1,176 @@
+# Transcription fix log — 1906.docx
+
+Generated: 2026-12-09T10:07:51.088366+00:00
+Fixes definition: `assets/input/1906/1906_fixes_reviewer1.json`
+
+## Applied (83)
+
+- **r1-001** p.41 — place name missing after the date
+  - `Thursday, January 18, 1906` → `Thursday, January 18, 1906 Paris`
+- **r1-002** p.42 — capitalise title
+  - `aesthetics of music` → `Aesthetics of Music`
+- **r1-003** p.47 — blank filled by reviewer
+  - `(___cery)` → `(Chancery)`
+- **r1-004** p.60 — blank filled by reviewer
+  - `ear is___ing` → `ear is running`
+- **r1-005** p.66 — double period
+  - `J..A. Smith` → `J.A. Smith`
+- **r1-006** p.67 — spelling
+  - `Rembelinkski` → `Rembelinski`
+- **r1-007** p.69 — spelling
+  - `Rembelenski` → `Rembelinski`
+- **r1-008** p.69 — stray comma
+  - `little teaching),.` → `little teaching).`
+- **r1-009** p.77 — typo
+  - `from 3-71` → `from 3-7!`
+- **r1-010** p.79 — name resolved by reviewer (was an uncertain, underlined reading)
+  - `Jephsen-Ninys` → `Jephsen-Norreys`
+- **r1-011** p.82 — place name
+  - `Saw Beltana` → `Saw Bettona`
+- **r1-012** p.83 — place name
+  - `Motoring in Albruzzi` → `Motoring in Abruzzi`
+- **r1-013** p.86 — missing spaces
+  - `withPlacciandAlbertHenraux` → `with Placci and Albert Henraux`
+- **r1-014** p.84 — typo
+  - `Santa Clavina hid the keys` → `Santa Clavina had the keys`
+- **r1-015** p.87 — capitalisation
+  - `Piazza and aqueduct` → `Piazza and Aqueduct`
+- **r1-016** p.92 — spelling
+  - `Rachell Perry` → `Rachel Perry`
+- **r1-017** p.94 — name
+  - `Mother, Neigh, Dr.` → `Mother, Neith, Dr.`
+- **r1-018** p.95 — missing comma
+  - `Mr. Sawyer Ned Warren` → `Mr. Sawyer, Ned Warren`
+- **r1-019** p.97 — typo
+  - `He came too to see he impression` → `He came too to see the impression`
+- **r1-020** p.106 — word split
+  - `at Beechentote` → `at Beechen tote`
+- **r1-021** p.115 — word split (same as p. 106)
+  - `in Beechentote` → `in Beechen tote`
+- **r1-022** p.108 — stray letter
+  - `JHoughton called` → `Houghton called`
+- **r1-023** p.108 — missing space
+  - `Went totown` → `Went to town`
+- **r1-024** p.108 — blank filled by reviewer
+  - `new ____ operation` → `new mastoid operation`
+- **r1-025** p.109 — stray period
+  - `Fr. Brown.,` → `Fr. Brown,`
+- **r1-026** p.119 — name
+  - `Stefano da Sevios` → `Stefano da Zevios`
+- **r1-027** p.134 — blank filled by reviewer
+  - `in __ ___ Park Lane` → `in their gorgeous Park Lane`
+- **r1-028** p.143 — blank filled by reviewer
+  - `Edst____ and Sterne` → `Edström and Sterne`
+- **r1-029** p.141 — place name missing at the start of the page
+  - `Thursday, Dec. 6, 1906` → `Thursday, Dec. 6, 1906 London`
+- **r1-u01** p.42 — underline (reviewer)
+  - `paper` → `<underline>paper</underline>`
+- **r1-u02** p.43 — underline (reviewer)
+  - `us` → `<underline>us</underline>`
+- **r1-u03** p.52 — underline (reviewer)
+  - `Pour!!` → `<underline>Pour!!</underline>`
+- **r1-u04** p.53 — underline (reviewer)
+  - `Very` → `<underline>Very</underline>`
+- **r1-u05** p.71 — underline (reviewer)
+  - `with` → `<underline>with</underline>`
+- **r1-u06** p.80 — underline (reviewer)
+  - `too` → `<underline>too</underline>`
+- **r1-u07** p.99 — underline (reviewer)
+  - `Kaltenberg` → `<underline>Kaltenberg</underline>`
+- **r1-s001** p.46 — not bold
+  - `Mr. Scott, Mr. Keyne` → `<clear bold>Mr. Scott, Mr. Keyne</clear>`
+- **r1-s002** p.53 — not underlined
+  - `Boccatis` → `<clear underline>Boccatis</clear>`
+- **r1-s003** p.76 — not underlined
+  - `guardaroba.` → `<clear underline>guardaroba.</clear>`
+- **r1-s004** p.50 — not underlined in the manuscript (reviewer note on p. 51)
+  - `compare` → `<clear underline>compare</clear>`
+- **r1-s005** p.40 — paragraph broken mid-entry
+  - `Crossed to Paris. ` → `<join with next paragraph>`
+- **r1-s006** p.49 — paragraph broken mid-entry
+  - `Bramantino. French lesson 2.` → `<join with next paragraph>`
+- **r1-s007** p.75 — paragraph broken mid-entry
+  - `on the Kenworthy Browns.` → `<join with next paragraph>`
+- **r1-s008** p.77 — paragraph broken mid-entry
+  - `Sat under trees till midnight.` → `<join with next paragraph>`
+- **r1-s009** p.96 — paragraph broken mid-entry
+  - `I feeling ill and resting.` → `<join with next paragraph>`
+- **r1-s010** p.57 — new line (reviewer)
+  - `awfully nice. Mr. Hind of the British` → `<new paragraph before> Mr. Hind of the British`
+- **r1-s011** p.41 — place name on its own line
+  - `January 18, 1906 Paris` → `<new paragraph before> Paris`
+- **r1-s012** p.63 — place name belongs to the top of the next page
+  - `Motoring` → `<moved below> [064]`
+- **r1-s013** p.81 — place name belongs to the top of the next page
+  - `Motoring in Umbria` → `<moved below> [082]`
+- **r1-s014** p.82 — place name belongs to the top of the next page
+  - `Motoring [in] Umbria, Piceno, Abruzzi` → `<moved below> [083]`
+- **r1-s015** p.83 — place name belongs to the top of the next page
+  - `Motoring in Abruzzi with Placci and A. Henraux` → `<moved below> [084]`
+- **r1-s016** p.86 — place name belongs to the top of the next page
+  - `Motoring in Abruzzi with Placci and Albert Henraux` → `<moved below> [087]`
+- **r1-s017** p.92 — place name belongs to the top of the next page
+  - `Venice` → `<moved below> [093]`
+- **r1-s018** p.93 — place name belongs to the top of the next page
+  - `Semmering` → `<moved below> [094]`
+- **r1-s019** p.94 — place name belongs to the top of the next page
+  - `Semmering - Vienna` → `<moved below> [095]`
+- **r1-s020** p.95 — place name belongs to the top of the next page
+  - `Vienna` → `<moved below> [096]`
+- **r1-s021** p.96 — place name belongs to the top of the next page
+  - `Vienna and Cracow` → `<moved below> [097]`
+- **r1-s022** p.97 — place name belongs to the top of the next page
+  - `Cracow, Vienna, Budapest` → `<moved below> [098]`
+- **r1-s023** p.98 — place name belongs to the top of the next page
+  - `Vienna, Lautschin` → `<moved below> [099]`
+- **r1-s024** p.99 — place name belongs to the top of the next page
+  - `Lautschin - Dresden` → `<moved below> [100]`
+- **r1-s025** p.100 — place name belongs to the top of the next page
+  - `Berlin` → `<moved below> [101]`
+- **r1-s026** p.101 — place name belongs to the top of the next page
+  - `Berlin - Hanover` → `<moved below> [102]`
+- **r1-s027** p.110 — place name belongs to the top of the next page
+  - `Fernhurst` → `<moved below> [111]`
+- **r1-s028** p.125 — place name belongs to the top of the next page
+  - `London` → `<moved below> [126]`
+- **r1-s029** p.127 — place name belongs to the top of the next page
+  - `London` → `<moved below> [128]`
+- **r1-s030** p.128 — place name belongs to the top of the next page
+  - `London` → `<moved below> [129]`
+- **r1-s031** p.129 — place name belongs to the top of the next page
+  - `London Madrid Oxford` → `<moved below> [130]`
+- **r1-s032** p.130 — place name belongs to the top of the next page
+  - `London` → `<moved below> [131]`
+- **r1-s033** p.132 — place name belongs to the top of the next page
+  - `London` → `<moved below> [133]`
+- **r1-s034** p.133 — place name belongs to the top of the next page
+  - `20 Morpeth Mansions, London` → `<moved below> [134]`
+- **r1-s035** p.134 — place name belongs to the top of the next page
+  - `London - Oxford` → `<moved below> [135]`
+- **r1-s036** p.135 — place name belongs to the top of the next page
+  - `London` → `<moved below> [136]`
+- **r1-s037** p.136 — place name belongs to the top of the next page
+  - `Oxford - London` → `<moved below> [137]`
+- **r1-s038** p.137 — place name belongs to the top of the next page
+  - `36 Kensington Square, London` → `<moved below> [138]`
+- **r1-s039** p.138 — place name belongs to the top of the next page
+  - `Ascot - Cambridge - London` → `<moved below> [139]`
+- **r1-s040** p.139 — place name belongs to the top of the next page
+  - `London` → `<moved below> [140]`
+- **r1-s041** p.141 — place name belongs to the top of the next page
+  - `London - Paris` → `<moved below> [142]`
+- **r1-s042** p.142 — place name belongs to the top of the next page
+  - `Paris - Florence` → `<moved below> [143]`
+- **r1-s043** p.143 — place name belongs to the top of the next page
+  - `Florence` → `<moved below> [144]`
+- **r1-s044** p.144 — place name belongs to the top of the next page
+  - `Florence` → `<moved below> [145]`
+- **r1-s045** p.145 — place name belongs to the top of the next page
+  - `Florence` → `<moved below> [146]`
+- **r1-s046** p.146 — place name belongs to the top of the next page
+  - `Florence` → `<moved below> [147]`
+- **r1-s047** p.141 — place name on its own line
+  - `Dec. 6, 1906 London` → `<new paragraph before> London`
+
+## Skipped / needs manual review (0)
+
